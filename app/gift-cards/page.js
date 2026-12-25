@@ -14,8 +14,8 @@ export default function GiftCards() {
       <section className="hero">
         <div className="shell">
           <div>
-            <h1 className="h-display">The gift of a <em>good table</em></h1>
-            <p className="lede">A Duke&apos;s gift card works for a birthday, a thank-you, or anyone who loves wild Pacific seafood. Good for dining in or takeout at all six locations, and it never expires. Yes, really.</p>
+            <h1 className="h-display">Give someone <em>dinner</em> at Duke&apos;s</h1>
+            <p className="lede">A Duke&apos;s gift card works for a birthday, a thank-you, or anyone who loves wild Pacific seafood. Good for dining in or takeout at all six locations, and it never expires.</p>
             <div className="hero-ctas">
               <a href={GIFT_CARDS.digital} className="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">Buy an e-gift card <Arrow /></a>
               <a href={GIFT_CARDS.physical} className="btn btn-ghost btn-lg" target="_blank" rel="noopener noreferrer">Buy a physical card</a>

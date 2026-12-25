@@ -12,7 +12,7 @@ export default function NotFound() {
       <section className="hero hero-text">
         <div className="shell">
           <div>
-            <h1 className="h-display">This page isn&apos;t on the <em>menu</em></h1>
+            <h1 className="h-display">We can&apos;t find that page</h1>
             <p className="lede">The link may have moved when we rebuilt the site. The chowder, happily, is right where it&apos;s always been.</p>
             <div className="hero-ctas">
               <Link href="/menus/" prefetch={false} className="btn btn-primary btn-lg">See the menus <Arrow /></Link>

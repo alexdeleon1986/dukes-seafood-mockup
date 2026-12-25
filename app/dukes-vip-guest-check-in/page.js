@@ -12,7 +12,7 @@ export default function VipCheckin() {
       <section className="hero">
         <div className="shell">
           <div>
-            <h1 className="h-display">Welcome <em>back</em></h1>
+            <h1 className="h-display">Check in after your meal</h1>
             <p className="lede">Email Club members, check in with your email and the restaurant you visited. We&apos;ll send a gift from Duke within 24 hours, good toward your next meal. Print it or show the email to your server.</p>
           </div>
           <div className="form-panel">

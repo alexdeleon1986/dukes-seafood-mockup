@@ -22,7 +22,7 @@ export default function GroupDining() {
       <section className="groups-head">
         <div className="shell">
           <div>
-            <h1 className="h-display">Your party, <em>Duke&apos;s style</em></h1>
+            <h1 className="h-display">Have your <em>party</em> at Duke&apos;s</h1>
             <p className="lede">Every Duke&apos;s takes groups, and Bellevue, South Lake Union, and Southcenter have private or semi-private rooms. Pick a restaurant to see its rooms and who to call.</p>
             <nav aria-label="Restaurants on this page">
               <ul className="groups-jump">

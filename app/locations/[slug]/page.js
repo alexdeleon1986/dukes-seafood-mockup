@@ -102,7 +102,7 @@ export default async function LocationPage({ params }) {
 
       <section className="sec about">
         <div className="shell">
-          <h2 className="h-display">{loc.about.heading[0]}<em>{loc.about.heading[1]}</em></h2>
+          <h2 className="h-display">{loc.about.heading[0]}<em>{loc.about.heading[1]}</em>{loc.about.heading[2]}</h2>
           <div>
             <p>{loc.lede}</p>
             {loc.about.paras.map((p) => <p key={p}>{p}</p>)}
@@ -116,7 +116,7 @@ export default async function LocationPage({ params }) {
             <Image src={loc.menuPhoto} alt={loc.menuPhotoAlt} fill sizes="(max-width: 880px) 100vw, 50vw" />
           </div>
           <div>
-            <h2 className="h-display">Menus &amp; <em>specials</em></h2>
+            <h2 className="h-display">Menus &amp; specials</h2>
             <div className="menus-list">
               {menuHub.map((m) => (
                 <Link key={m.slug} href={`/menus/${m.slug}/`} prefetch={false}>
@@ -132,7 +132,7 @@ export default async function LocationPage({ params }) {
       <section className="reserve" id="reserve">
         <div className="shell">
           <div>
-            <h2 className="h-display">Reserve at <em>{loc.name}</em></h2>
+            <h2 className="h-display">Book a table at {loc.name}</h2>
             <p className="lede">Walk-ins are always welcome at the bar, with the full menu and happy hour served there every day of the week.</p>
           </div>
           <ReservationWidget slug={loc.slug} />
@@ -142,7 +142,7 @@ export default async function LocationPage({ params }) {
       <section className="sec" id="events">
         <div className="shell">
           <div className="sec-head">
-            <h2 className="h-display">Private &amp; group <em>dining</em></h2>
+            <h2 className="h-display">Private &amp; group dining</h2>
             <p className="head-aside">{loc.events.intro.join(' ')}</p>
           </div>
           <EventRooms loc={loc} />
@@ -153,7 +153,7 @@ export default async function LocationPage({ params }) {
       <section className="sec visit" id="visit">
         <div className="shell">
           <div>
-            <h2 className="h-display">Visit <em>{loc.name}</em></h2>
+            <h2 className="h-display">Getting here</h2>
             <address className="address-block">
               {loc.address.map((line) => <span key={line}>{line}</span>)}
               <a href={`tel:${loc.phoneHref}`}>{loc.phone}</a>
@@ -178,7 +178,7 @@ export default async function LocationPage({ params }) {
 
       <section className="sec">
         <div className="shell">
-          <h2 className="h-display">Visit another <em>Duke&apos;s</em></h2>
+          <h2 className="h-display">The other five Duke&apos;s</h2>
           <div className="menus-list">
             {siblings.map((s) => (
               <Link key={s.slug} href={`/locations/${s.slug}/`} prefetch={false}>

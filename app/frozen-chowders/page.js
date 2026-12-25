@@ -50,7 +50,7 @@ export default function FrozenChowders() {
       <section className="hero">
         <div className="shell">
           <div>
-            <h1 className="h-display">Duke&apos;s chowder, <em>at home</em></h1>
+            <h1 className="h-display">Keep some chowder in the <em>freezer</em></h1>
             <p className="lede">All the flavors of our signature chowders, ready any night of the week. Every one is gluten free and simple to make. Keep it frozen, then boil the pouch. Serves one to two.</p>
             <div className="hero-ctas">
               <a href={SOUND_BITES} className="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">Order from Sound Bites <Arrow /></a>
@@ -65,7 +65,7 @@ export default function FrozenChowders() {
 
       <section className="sec">
         <div className="shell shell-products">
-          <h2 className="h-display">Three to <em>choose from</em></h2>
+          <h2 className="h-display">Clam, lobster, or crab?</h2>
           <div className="product-grid">
             {PRODUCTS.map((p) => (
               <article className="product-card" key={p.name}>
@@ -91,7 +91,7 @@ export default function FrozenChowders() {
 
       <section className="sec">
         <div className="shell-narrow">
-          <h2 className="h-display">Find it <em>near you</em></h2>
+          <h2 className="h-display">Where to buy it</h2>
           <p className="body">Duke&apos;s frozen chowders and bisque are stocked at grocers around the Puget Sound:</p>
           <ul className="plain-list">
             {RETAILERS.map((r) => <li key={r}>{r}</li>)}

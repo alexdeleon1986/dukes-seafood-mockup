@@ -18,7 +18,7 @@ export default async function MenusHub() {
       <section className="menus-hub">
         <div className="shell">
           <div>
-            <h1 className="h-display">Menus &amp; <em>specials</em></h1>
+            <h1 className="h-display">Menus &amp; specials</h1>
             <div className="menus-list">
               {hub.map((m) => (
                 <Link key={m.slug} href={`/menus/${m.slug}/`} prefetch={false}>

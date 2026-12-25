@@ -14,7 +14,7 @@ export default function DukesVip() {
       <section className="hero hero-text">
         <div className="shell">
           <div>
-            <h1 className="h-display">Duke&apos;s <em>Email Club</em></h1>
+            <h1 className="h-display">Duke&apos;s Email Club</h1>
             <p className="lede">A 2-for-1 entree when you join, a free entree every birthday, and up to $20 off your next meal each time you dine and check in.</p>
           </div>
         </div>
@@ -28,7 +28,7 @@ export default function DukesVip() {
             <Link href="/vip-club-sign-up/" prefetch={false} className="btn btn-primary btn-lg">Join the email club <Arrow /></Link>
           </div>
           <div className="vip-card">
-            <h2 className="h-display">Welcome back</h2>
+            <h2 className="h-display">Already a member?</h2>
             <p className="body">Just finished a meal with us? Check in with your email and location, and we&apos;ll send a Frequent Diner offer worth up to $20 off your next visit. Every visit qualifies.</p>
             <Link href="/dukes-vip-guest-check-in/" prefetch={false} className="btn btn-primary btn-lg">Check in now <Arrow /></Link>
           </div>
@@ -37,7 +37,7 @@ export default function DukesVip() {
 
       <section className="sec">
         <div className="shell-narrow">
-          <h2 className="h-display">What members <em>get</em></h2>
+          <h2 className="h-display">What members get</h2>
           <div className="benefit">
             <h3>A 2-for-1 entree to start</h3>
             <p className="body">Sign up and we send a 2-for-1 entree offer right away. Buy one entree at full price, get one of our five top choices free.</p>

@@ -7,7 +7,7 @@ import ReservationWidget from '@/components/ReservationWidget';
 import { AWARDS, GUARANTEE } from '@/lib/awards';
 import { HAPPY_HOUR } from '@/lib/hours';
 import { LOCATION_LIST } from '@/lib/locations';
-import { FOUNDATION_URL, YEARS, YEARS_START } from '@/lib/site';
+import { FOUNDATION_URL } from '@/lib/site';
 import { Arrow } from '@/components/icons';
 
 export const metadata = {
@@ -25,8 +25,8 @@ export default function Home() {
         <div className="hv-stage">
           <HeroVideoBackground />
           <div className="hv-content">
-            <h1 className="h-display">Pacific Northwest seafood, <em><span className="nowrap">family-run</span> since 1977</em></h1>
-            <p className="lede">Wild Alaska salmon, Dungeness crab, and a clam chowder recipe from Duke&apos;s grandfather in New England, served in six dining rooms around Puget Sound.</p>
+            <h1 className="h-display">Seafood as <em>wild</em> as it gets</h1>
+            <p className="lede">Wild Alaska salmon, Dungeness crab, and clam chowder from Duke&apos;s grandfather&apos;s recipe. <span className="nowrap">Family-run</span> since 1977, with six restaurants around Puget Sound.</p>
             <div className="hero-ctas">
               <a href="#reserve" className="btn btn-cream btn-lg">Reserve a table <Arrow /></a>
               <a href="#locations" className="btn btn-outline btn-lg">Find a location</a>
@@ -44,7 +44,7 @@ export default function Home() {
       <section className="reserve" id="reserve">
         <div className="shell">
           <div>
-            <h2 className="h-display">Reserve a table at <em>any of the six</em></h2>
+            <h2 className="h-display">Book a table</h2>
             <p className="lede">Pick a dining room, a date, and a time. We&apos;ll hand you off to OpenTable to confirm.</p>
           </div>
           <ReservationWidget />
@@ -54,7 +54,7 @@ export default function Home() {
       <section className="sec" id="locations">
         <div className="shell">
           <div className="sec-head">
-            <h2 className="h-display">One menu, served across <em>six dining rooms</em></h2>
+            <h2 className="h-display">Which Duke&apos;s are you coming to?</h2>
             <p className="head-aside">From South Lake Union to Tacoma&apos;s Ruston Way, every Duke&apos;s serves the same menu and pours from the same wine list, and the Moscrip family still owns and runs the company. Pick the view that suits the night.</p>
           </div>
           <div className="locations-grid">
@@ -76,8 +76,8 @@ export default function Home() {
               <Image src="/images/patio-spread.jpg" alt="Fish and chips, a sandwich, fries and a cocktail on a sunny Duke's patio table" fill sizes="(max-width: 880px) 100vw, 50vw" />
             </div>
             <div>
-              <h2 className="h-display">Happy hour comes around <em>twice a day</em>, and the plates never shrink</h2>
-              <p>Happy hour runs {HAPPY_HOUR}, seven days a week, in the bar and out on the deck. The dishes come straight off the regular menu at happy hour prices, in full portions.</p>
+              <h2 className="h-display">Happy hour is {HAPPY_HOUR}, every day</h2>
+              <p>It&apos;s in the bar and out on the deck. The dishes come straight off the regular menu at happy hour prices, in full portions.</p>
               <div className="actions">
                 <Link href="/menus/happy-hour-menu/" prefetch={false} className="btn btn-primary">See the happy hour menu <Arrow /></Link>
                 <Link href="/locations/" prefetch={false} className="btn btn-ghost">Find a table</Link>
@@ -94,8 +94,8 @@ export default function Home() {
               <Image src="/images/chowder-hero.jpg" alt="Duke's clam chowder in a sourdough bread bowl on a blue-checked plate" fill sizes="(max-width: 880px) 100vw, 50vw" />
             </div>
             <div>
-              <h2 className="h-display">Duke&apos;s grandfather&apos;s recipe won the <em><span className="nowrap">Cook-Off</span> three years running</em></h2>
-              <p>It started as Duke&apos;s Grampa Cox&apos;s New England recipe, and it took a while to get right. The chef threatened to quit more than once. Then it won the Seattle Chowder Cook-Off three years running, and they asked us to stop entering so someone else could have a turn.</p>
+              <h2 className="h-display">They asked us to <em>stop entering</em> the Chowder <span className="nowrap">Cook-Off</span></h2>
+              <p>It started as Duke&apos;s Grampa Cox&apos;s New England recipe, and it took a while to get right. The chef threatened to quit more than once. Then it won the Seattle Chowder Cook-Off three years running, and the organizers made Duke an honorary judge so someone else could have a turn.</p>
               <p>The clam, lobster, and crab go home frozen now too, stocked in Puget Sound grocery freezers and delivered by Sound Bites.</p>
               <div className="actions">
                 <Link href="/frozen-chowders/" prefetch={false} className="btn btn-primary">Take it home <Arrow /></Link>
@@ -113,8 +113,8 @@ export default function Home() {
               <Image src="/images/duke-net.jpg" alt="Duke Moscrip kneeling on a fishing boat beside a net full of fish" fill sizes="(max-width: 880px) 100vw, 50vw" />
             </div>
             <div>
-              <h2 className="h-display">Seattle&apos;s been eating here <em>since 1977</em></h2>
-              <p>Duke opened the first Duke&apos;s two blocks from the Seattle Center, with cigar boxes for a register because nobody had set up a real one yet. {YEARS_START} later his son John runs the company, and Duke has spent decades flying up to Alaska to see how his salmon and halibut are caught.</p>
+              <h2 className="h-display">Duke goes to <em>Alaska</em> to check on the fish</h2>
+              <p>He&apos;s spent decades flying up to see how his salmon and halibut are caught. He opened the first Duke&apos;s in 1977, two blocks from the Seattle Center, with cigar boxes for a register because nobody had set up a real one yet. His son John runs the company now.</p>
               <blockquote>
                 <p>&ldquo;{GUARANTEE.quote}&rdquo;</p>
                 <footer>{GUARANTEE.attribution}</footer>
@@ -129,7 +129,7 @@ export default function Home() {
               <Image src="/images/damsel-on-a-train.webp" alt="Four people on a stage holding oversized plush salmon in front of the Duke's Damsel on a Train sign" fill sizes="(max-width: 880px) 100vw, 33vw" />
             </div>
             <div>
-              <h3 className="h-display">We&apos;ve served wild salmon for {YEARS}, and we&apos;d like to <em>serve it for fifty more</em></h3>
+              <h3 className="h-display">We&apos;re raising money to save wild salmon</h3>
               <p>Wild Pacific salmon are running out of clean, cold water to spawn in. In 2022 we started the Duke&apos;s Damsel on a Train Foundation, with Damsel Cellars and Pat Monahan of the band Train, to raise money for the nonprofits that protect them. Proceeds from Up River Red and Up River White, two wines made for the cause and poured at all six Duke&apos;s, go there too. <a href={FOUNDATION_URL}>Visit the foundation</a></p>
             </div>
           </div>
@@ -139,8 +139,8 @@ export default function Home() {
       <section className="newsletter">
         <div className="shell">
           <div>
-            <h2 className="h-display">Join the club and dinner&apos;s <em>two-for-one</em></h2>
-            <p>Join the club and a 2-for-1 dinner offer lands in your inbox. There&apos;s a free entree every birthday too, because Duke decided long ago that nobody pays for dinner on their birthday. Check in when you dine and the visit works for you: $10 off a bill of $50, $20 off a bill of $100.</p>
+            <h2 className="h-display">Join the email club and get a <span className="nowrap">2-for-1</span> dinner</h2>
+            <p>The offer lands in your inbox when you sign up. There&apos;s a free entree every birthday too, because Duke decided long ago that nobody pays for dinner on their birthday. Check in when you dine and the visit works for you: $10 off a bill of $50, $20 off a bill of $100.</p>
           </div>
           <NewsletterForm />
         </div>

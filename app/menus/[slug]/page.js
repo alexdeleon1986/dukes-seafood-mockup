@@ -116,7 +116,7 @@ export default async function MenuPage({ params }) {
       <section className={`menu-head${img ? '' : ' no-photo'}`}>
         <div className="shell">
           <div>
-            <h1 className="h-display">{menu.name} <em>menu</em></h1>
+            <h1 className="h-display">{menu.name} menu</h1>
             <p className="lede">{menu.note}</p>
             <div className="hero-ctas">
               <ReserveModal triggerClassName="btn btn-primary" triggerLabel="Reserve a table" />
@@ -168,7 +168,7 @@ export default async function MenuPage({ params }) {
             </aside>
 
             <nav className="menu-more" aria-labelledby="menu-more-h">
-              <h2 className="h-display" id="menu-more-h">More <em>menus</em></h2>
+              <h2 className="h-display" id="menu-more-h">More menus</h2>
               <div className="menus-list">
                 {others.map((m) => (
                   <Link key={m.slug} href={`/menus/${m.slug}/`} prefetch={false}>

@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { GUARANTEE } from '@/lib/awards';
-import { FOUNDATION_URL, YEARS } from '@/lib/site';
+import { FOUNDATION_URL } from '@/lib/site';
 import { Arrow } from '@/components/icons';
 
 export const metadata = {
@@ -39,7 +39,7 @@ export default function OurStory() {
       <section className="hero">
         <div className="shell">
           <div>
-            <h1 className="h-display">The register was a cigar box, and <em>the family still runs the place</em></h1>
+            <h1 className="h-display">We opened with <em>cigar boxes</em> for a cash register</h1>
             <p className="lede">Duke Moscrip opened the first restaurant in 1977. His son John runs the company now, and there are six Duke&apos;s around Puget Sound.</p>
           </div>
           <div className="photo">
@@ -51,9 +51,9 @@ export default function OurStory() {
       <section className="sec story-start">
         <div className="shell">
           <div>
-            <h2 className="h-display">Duke wanted somewhere <em>less formal</em>, so in 1977 he went and opened it</h2>
+            <h2 className="h-display">Duke wanted a hangout</h2>
             <p>Duke Moscrip broke away from a partnership at Ray&apos;s Boathouse and opened the first Duke&apos;s Bar &amp; Grill on Queen Anne, two blocks from the Seattle Center. Cigar boxes stood in for a register because nobody had time to set up a real one yet.</p>
-            <p>He wanted a hangout. Quality, but no fuss. That tension between casual and serious has run through every Duke&apos;s since.</p>
+            <p>The idea was quality without the fuss. Every Duke&apos;s since has worked the same way.</p>
           </div>
           <div className="story-photos">
             <figure>
@@ -84,8 +84,8 @@ export default function OurStory() {
             <Image src="/images/duke-net.jpg" alt="Duke Moscrip kneeling on a fishing boat beside a net full of fish" fill sizes="(max-width: 880px) 100vw, 60vw" />
           </div>
           <div>
-            <h2 className="h-display">Duke goes up to Alaska to <em>meet the boats himself</em></h2>
-            <p>He has spent decades making the trip to see how his salmon and halibut are caught and handled. On one of them, years back, his favorite captain held up a halibut that was too small, called it &ldquo;not Dukeworthy,&rdquo; and said to toss it back. The word stuck. Duke&apos;s still uses it for the fishermen and farmers it buys from.</p>
+            <h2 className="h-display">How we got the word <em>Dukeworthy</em></h2>
+            <p>Duke has spent decades going up to Alaska to see how his salmon and halibut are caught and handled. On one trip, years back, his favorite captain held up a halibut that was too small, called it &ldquo;not Dukeworthy,&rdquo; and said to toss it back. The word stuck. Duke&apos;s still uses it for the fishermen and farmers it buys from.</p>
             <p>Alaska&apos;s constitution has required sustainable fisheries since statehood in 1959. That&apos;s the law our Alaska suppliers fish under.</p>
           </div>
         </div>
@@ -93,7 +93,7 @@ export default function OurStory() {
 
       <section className="sec">
         <div className="shell">
-          <h2 className="h-display">Duke, John, and the man <em>running the kitchens</em></h2>
+          <h2 className="h-display">Who runs Duke&apos;s</h2>
           <ul className="people">
             {PEOPLE.map((p) => (
               <li key={p.name}>
@@ -110,7 +110,7 @@ export default function OurStory() {
       <section className="sec story-years">
         <div className="shell">
           <div className="story-years-side">
-            <h2 className="h-display">Fifty years, <em>give or take</em></h2>
+            <h2 className="h-display">Duke&apos;s, year by year</h2>
             <figure>
               <Image src="/images/duke-hero.jpg" alt="Duke Moscrip on a dock holding a large salmon, with fishing boats behind him" width={652} height={489} sizes="(max-width: 880px) 100vw, 380px" />
               <figcaption>Duke on the dock.</figcaption>
@@ -133,8 +133,8 @@ export default function OurStory() {
       <section className="reserve story-foundation">
         <div className="shell">
           <div>
-            <h2 className="h-display">We&apos;ve served wild salmon for {YEARS}, and we&apos;d like to <em>serve it for fifty more</em></h2>
-            <p className="lede">In 2022 we started the Duke&apos;s Damsel on a Train Foundation with Damsel Cellars and Pat Monahan of the band Train. It raises money for nonprofits that protect wild salmon, partly through two wines we pour, Up River Red and Up River White.</p>
+            <h2 className="h-display">We&apos;re raising money to save wild salmon</h2>
+            <p className="lede">In 2022 we started the Duke&apos;s Damsel on a Train Foundation with Damsel Cellars and Pat Monahan of the band Train. The money goes to nonprofits that protect wild salmon, and some of it comes from two wines we pour, Up River Red and Up River White.</p>
             <a href={FOUNDATION_URL} className="btn btn-cream btn-lg">Visit the foundation <Arrow /></a>
           </div>
           <div className="photo">
