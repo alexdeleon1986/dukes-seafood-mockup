@@ -51,8 +51,11 @@ function menuSchema(menu) {
         '@type': 'MenuItem',
         name: it.name,
         ...(it.desc ? { description: it.desc } : {}),
-        ...(it.price && /\d/.test(it.price)
-          ? { offers: { '@type': 'Offer', price: it.price.replace(/[^0-9.]/g, '') || undefined, priceCurrency: 'USD' } }
+        // Multi-size prices ("$16.90/$21.90/$26.90") use the first (smallest)
+        // size. Stripping non-digits used to glue them into "16.9021.9026.90".
+        // "$3 OFF" happy hour discounts aren't prices, so they're skipped.
+        ...(it.price && !/off/i.test(it.price) && /\d/.test(it.price)
+          ? { offers: { '@type': 'Offer', price: it.price.match(/\d+(?:\.\d+)?/)[0], priceCurrency: 'USD' } }
           : {}),
         ...(it.gf ? { suitableForDiet: 'https://schema.org/GlutenFreeDiet' } : {}),
       })),
@@ -125,6 +128,19 @@ export default async function MenuPage({ params }) {
               ))}
             </div>
           ))}
+
+          {/* Required on every menu. Wording copied verbatim from the live
+              dukesseafood.com menus (Nov 2026); do not paraphrase. Kept in the
+              template, not the sheet, so a sheet edit can never drop them. */}
+          <aside className="menu-notices" aria-label="Menu notices">
+            <p>Prices may vary by location.</p>
+            <p>
+              <strong>GF</strong> Gluten Free Selection - GF menu items were developed for the purpose of accommodating people who have a desire to avoid gluten in food products. Please note our kitchen is not gluten free and we cannot guarantee that menu items have not come in contact with gluten products during the preparation in our kitchen.
+            </p>
+            <p>
+              <strong>Notice Required by the County:</strong> Consuming raw or undercooked meats, poultry, seafood, shellfish or eggs under cooked to your specification may increase your risk of foodborne illness, especially if you have certain medical conditions.
+            </p>
+          </aside>
 
           <nav className="menu-more" aria-label="Browse other menus">
             <span className="menu-more-label">Keep exploring</span>
