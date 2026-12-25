@@ -56,7 +56,7 @@ the static copy in `lib/menus.js`, and the VIP form endpoints return 503.
 | `/sitemap.xml` · `/robots.txt` | `app/sitemap.js` · `app/robots.js` | Search engines are let in only at dukesseafood.com. Every other address, the public vercel.app one included, gets `Disallow: /` and a `noindex` header (`next.config.mjs`). |
 
 Plus `app/not-found.js` (404) and `app/layout.js` (fonts: Newsreader, Geist,
-JetBrains Mono; Nav + Footer; sitewide Restaurant-organization + WebSite JSON-LD).
+JetBrains Mono; Nav + Footer; sitewide Organization + WebSite JSON-LD).
 
 ## Editing content
 
