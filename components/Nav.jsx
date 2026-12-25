@@ -1,78 +1,73 @@
 'use client';
-import { useState, useEffect } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
+import Icon from '@/components/icons';
 import ReserveModal from '@/components/ReserveModal';
-import { LOCATION_LIST } from '@/lib/locations';
+import { RESERVE_LOCATIONS } from '@/lib/reserve';
+import { ORDER_URL } from '@/lib/site';
 
-const ORDER_URL = 'https://order.online/business/dukes-seafood-22397';
-const RESERVE_ORDER = ['lake-union','bellevue','green-lake','tacoma','southcenter','kent-station'];
-const RESERVE_LOCATIONS = RESERVE_ORDER
-  .map((slug) => LOCATION_LIST.find((l) => l.slug === slug))
-  .filter(Boolean)
-  .map((l) => ({ slug: l.slug, name: l.name, rid: l.rid }));
+const LEFT = [['/menus/', 'Menus'], ['/locations/', 'Locations'], ['/group-dining/', 'Private Dining']];
+const RIGHT = [['/chowder/', 'Chowder'], ['/our-story/', 'Our Story']];
 
 export default function Nav() {
+  const pathname = usePathname() || '/';
   const [open, setOpen] = useState(false);
-  const pathname = usePathname();
+  const menuRef = useRef(null);
 
-  useEffect(() => { setOpen(false); }, [pathname]);
-  useEffect(() => {
-    document.body.classList.toggle('menu-open', open);
-    return () => document.body.classList.remove('menu-open');
-  }, [open]);
+  // On a restaurant's own page, Reserve starts on that restaurant.
+  const pageSlug = pathname.match(/^\/locations\/([^/]+)/)?.[1];
+  const here = RESERVE_LOCATIONS.some((l) => l.slug === pageSlug) ? pageSlug : undefined;
 
-  const isActive = (href) => pathname === href || (href !== '/' && pathname.startsWith(href));
+  const closeMenu = () => menuRef.current?.close();
+  useEffect(() => { menuRef.current?.close(); }, [pathname]);
+
+  const current = (href) => (pathname.startsWith(href) ? { 'aria-current': pathname === href ? 'page' : 'true' } : {});
+  // Prefetching these pages also fetched their photos, on every page view.
+  const link = ([href, label]) => (
+    <Link key={href} href={href} prefetch={false} className="nav-link" {...current(href)}>{label}</Link>
+  );
 
   return (
-    <nav className="nav">
+    <header className="nav">
       <div className="shell">
         <button
+          type="button"
           className="hamburger"
-          aria-label={open ? 'Close menu' : 'Open menu'}
+          aria-label="Open menu"
+          aria-haspopup="dialog"
           aria-expanded={open}
-          aria-controls="mobile-menu"
-          onClick={() => setOpen((v) => !v)}
+          onClick={() => { menuRef.current.showModal(); setOpen(true); }}
         >
-          <span></span><span></span><span></span>
+          <Icon name="menu" size={28} />
         </button>
 
-        <div className="nav-left">
-          <Link href="/menus" className={`nav-link nav-link-hide-mobile ${isActive('/menus') ? 'active' : ''}`}>Menus</Link>
-          <Link href="/locations" className={`nav-link nav-link-hide-mobile ${isActive('/locations') ? 'active' : ''}`}>Locations</Link>
-          <a href="/group-dining/" className="nav-link nav-link-hide-mobile">Private Dining</a>
-        </div>
+        <nav className="nav-left" aria-label="Main">{LEFT.map(link)}</nav>
 
-        <Link href="/" className="wordmark">
-          <Image src="/images/dukes-logo.png" alt="Duke's Seafood" width={160} height={48} style={{ width: 160, height: 48, objectFit: 'contain', display: 'block', margin: '0 auto 2px' }} priority />
+        <Link href="/" prefetch={false} className="wordmark">
+          <Image src="/images/dukes-logo.png" alt="Duke's Seafood, home" width={160} height={55} loading="eager" />
           <span className="small">Wild Pacific Seafood · Since 1977</span>
         </Link>
 
         <div className="nav-right">
-          <Link href="/chowder" className={`nav-link nav-link-hide-mobile ${isActive('/chowder') ? 'active' : ''}`}>Chowder</Link>
-          <Link href="/our-story" className={`nav-link nav-link-hide-mobile ${isActive('/our-story') ? 'active' : ''}`}>Our Story</Link>
-          <ReserveModal locations={RESERVE_LOCATIONS} triggerClassName="btn btn-primary btn-sm" triggerLabel="Reserve" />
+          <nav aria-label="About Duke's">{RIGHT.map(link)}</nav>
+          <ReserveModal defaultSlug={here} triggerClassName="btn btn-primary btn-sm" triggerLabel="Reserve" showArrow={false} />
         </div>
       </div>
 
-      {/* Mobile overlay */}
-      <div className="mobile-menu" id="mobile-menu" aria-hidden={!open} onClick={(e) => { if (e.target === e.currentTarget) setOpen(false); }}>
-        <div className="mobile-menu-inner">
-          <button className="mobile-menu-close" aria-label="Close menu" onClick={() => setOpen(false)}>×</button>
-          <Link href="/menus">Menus</Link>
-          <Link href="/locations">Locations</Link>
-          <a href="/group-dining/">Private Dining</a>
-          <Link href="/chowder">Chowder</Link>
-          <Link href="/our-story">Our Story</Link>
-          <ReserveModal locations={RESERVE_LOCATIONS} triggerClassName="mobile-menu-cta" triggerLabel="Reserve a table" showArrow={false} />
-          <div className="mobile-menu-rail">
-            <a href={ORDER_URL}>Order online</a>
-            <span className="dot">·</span>
-            <a href="/locations">Reservations</a>
-          </div>
-        </div>
-      </div>
-    </nav>
+      {/* Phone and small tablet menu. The <dialog> closes on Escape and keeps
+          focus inside while it's open. */}
+      <dialog ref={menuRef} className="mobile-menu" aria-label="Menu" onClose={() => setOpen(false)}>
+        <nav className="mobile-menu-inner" aria-label="Main">
+          <button type="button" className="mobile-menu-close" aria-label="Close menu" onClick={closeMenu}><Icon name="close" size={28} /></button>
+          {[...LEFT, ...RIGHT].map(([href, label]) => (
+            <Link key={href} href={href} prefetch={false} onClick={closeMenu} {...current(href)}>{label}</Link>
+          ))}
+          <ReserveModal defaultSlug={here} triggerClassName="btn mobile-menu-cta" triggerLabel="Reserve a table" showArrow={false} />
+          <a href={ORDER_URL} className="btn mobile-menu-order">Order online</a>
+        </nav>
+      </dialog>
+    </header>
   );
 }

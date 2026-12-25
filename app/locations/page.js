@@ -1,5 +1,7 @@
 import Image from 'next/image';
-import { LOCATION_LIST } from '@/lib/locations';
+import Link from 'next/link';
+import { LOCATION_LIST, directionsUrl } from '@/lib/locations';
+import { HAPPY_HOUR, weekSummary } from '@/lib/hours';
 import ReserveModal from '@/components/ReserveModal';
 
 export const metadata = {
@@ -10,37 +12,35 @@ export const metadata = {
 
 export default function LocationsIndex() {
   return (
-    <>
-      <section className="hero">
+    <div className="page-locs">
+      <section className="page-head">
         <div className="shell">
-          <div>
-            <h1 className="h-display">Six dining rooms, <em>one family</em></h1>
-            <p className="lede">From the Tacoma waterfront to downtown Bellevue, every Duke&apos;s pours from the same wine list, and the Moscrip family still owns and runs the company. Pick the view that suits the night.</p>
-            <div className="hero-ctas">
-              <ReserveModal locations={LOCATION_LIST} triggerClassName="btn btn-primary btn-lg" triggerLabel="Reserve a table" />
-              <a href="https://order.online/business/dukes-seafood-22397" className="btn btn-ghost btn-lg">Order online</a>
-            </div>
-          </div>
-          <div className="photo imgfill" style={{ aspectRatio: '4/5' }}>
-            <Image src="/images/tacoma-hero.jpg" alt="Duke's Seafood on the Tacoma waterfront" fill sizes="(max-width: 880px) 100vw, 50vw" priority style={{ objectFit: 'cover' }} />
-          </div>
+          <h1 className="h-display">Six dining rooms, <em>one family</em></h1>
+          <p className="lede">From the Tacoma waterfront to downtown Bellevue, the Moscrip family still owns and runs every one. Happy hour is {HAPPY_HOUR}, daily, at all six.</p>
+          <ReserveModal triggerClassName="btn btn-primary btn-lg" triggerLabel="Reserve a table" />
         </div>
       </section>
 
-      <section className="sec">
+      <section className="locs">
         <div className="shell">
-          <div className="locations-grid">
-            {LOCATION_LIST.map((l) => (
-              <a key={l.slug} href={`/locations/${l.slug}/`} className="location-card">
-                <div className="photo imgfill"><Image src={l.heroPhoto} alt={`Duke's ${l.name}`} fill sizes="(max-width: 880px) 100vw, 33vw" style={{ objectFit: 'cover' }} /></div>
-                <div className="city">{l.name}</div>
-                <div className="meta">{l.heroLede}</div>
-                <div className="arr"><span>Visit page</span><span>→</span></div>
-              </a>
-            ))}
-          </div>
+          {LOCATION_LIST.map((l, i) => (
+            <article key={l.slug} className="loc-card">
+              <div className="photo">
+                <Image src={l.photo} alt="" fill sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 33vw" loading={i < 3 ? 'eager' : 'lazy'} />
+              </div>
+              <div className="loc-card-body">
+                <h2 className="h-display"><Link href={`/locations/${l.slug}/`} prefetch={false}>{l.name}</Link></h2>
+                <p>{l.line}</p>
+                <dl>
+                  <div><dt>Address</dt><dd><a href={directionsUrl(l)} aria-label={`Directions to ${l.name}, ${l.address.join(', ')}`}>{l.address[0]}, <span className="nowrap">{l.address[1]}</span></a></dd></div>
+                  <div><dt>Hours</dt><dd>{weekSummary(l.weekendClose)}</dd></div>
+                  <div><dt>Phone</dt><dd><a href={`tel:${l.phoneHref}`}>{l.phone}</a></dd></div>
+                </dl>
+              </div>
+            </article>
+          ))}
         </div>
       </section>
-    </>
+    </div>
   );
 }

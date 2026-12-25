@@ -4,6 +4,20 @@ const nextConfig = {
   // don't each eat a 308 redirect hop.
   trailingSlash: true,
 
+  // Any address other than dukesseafood.com stays out of search, including the
+  // public vercel.app copy of the production build. It goes by the address, so
+  // the real domain is indexable the moment it points here. app/robots.js
+  // follows the same rule.
+  async headers() {
+    return [
+      {
+        source: '/:path*',
+        missing: [{ type: 'host', value: '(www\\.)?dukesseafood\\.com' }],
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }],
+      },
+    ];
+  },
+
   // 2.5 — Blog/recipes content paths. UNCOMMENT once WordPress is moved to
   // wp.dukesseafood.com (SiteGround) and subdomain SSL is confirmed. Until then,
   // /blog and /recipes still resolve on the current WP apex; do NOT enable these
