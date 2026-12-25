@@ -130,12 +130,12 @@ export default function OurStory() {
         </div>
       </section>
 
-      <section className="reserve story-foundation">
+      <section className="closer story-foundation">
         <div className="shell">
           <div>
             <h2 className="h-display">We&apos;ve served wild salmon for {YEARS}, and we&apos;d like to <em>serve it for fifty more</em></h2>
             <p className="lede">In 2022 we started the Duke&apos;s Damsel on a Train Foundation with Damsel Cellars and Pat Monahan of the band Train. It raises money for nonprofits that protect wild salmon, partly through two wines we pour, Up River Red and Up River White.</p>
-            <a href={FOUNDATION_URL} className="btn btn-cream btn-lg">Visit the foundation <Arrow /></a>
+            <a href={FOUNDATION_URL} className="btn btn-primary btn-lg">Visit the foundation <Arrow /></a>
           </div>
           <div className="photo">
             <Image src="/images/foundation-logo.jpg" alt="Duke's Damsel on a Train Foundation logo" fill sizes="(max-width: 960px) 100vw, 40vw" />

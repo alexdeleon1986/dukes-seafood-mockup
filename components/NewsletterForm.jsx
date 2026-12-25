@@ -14,7 +14,7 @@ export default function NewsletterForm() {
   if (!FORMS_ENABLED) {
     return (
       <div className="newsletter-cta">
-        <a href="/vip-club-sign-up/" className="btn btn-cream btn-lg">Join the email club <Arrow /></a>
+        <a href="/vip-club-sign-up/" className="btn btn-primary btn-lg">Join the email club <Arrow /></a>
         <p className="newsletter-fineprint">One email a couple times a month. Unsubscribe anytime.</p>
       </div>
     );
@@ -55,7 +55,7 @@ export default function NewsletterForm() {
           aria-invalid={error ? true : undefined}
           aria-describedby={`${id}-note`}
         />
-        <button type="submit" className="btn btn-cream" disabled={state === 'sending'}>{state === 'sending' ? 'Joining' : 'Join'}</button>
+        <button type="submit" className="btn btn-primary" disabled={state === 'sending'}>{state === 'sending' ? 'Joining' : 'Join'}</button>
       </div>
       <p id={`${id}-note`} className={error ? 'newsletter-error' : 'newsletter-fineprint'} role={error ? 'alert' : undefined}>
         {error || 'One email a couple times a month. Unsubscribe anytime.'}

@@ -112,9 +112,6 @@ export default async function LocationPage({ params }) {
 
       <section className="sec menus" id="menus">
         <div className="shell">
-          <div className="photo">
-            <Image src={loc.menuPhoto} alt={loc.menuPhotoAlt} fill sizes="(max-width: 880px) 100vw, 50vw" />
-          </div>
           <div>
             <h2 className="h-display">Menus &amp; <em>specials</em></h2>
             <div className="menus-list">
@@ -125,6 +122,10 @@ export default async function LocationPage({ params }) {
                 </Link>
               ))}
             </div>
+          </div>
+          {/* A wide photo in a tall slot on desktop, so it needs more than half the screen's width. */}
+          <div className="photo">
+            <Image src={loc.menuPhoto} alt={loc.menuPhotoAlt} fill sizes="(max-width: 880px) 100vw, 72vw" />
           </div>
         </div>
       </section>

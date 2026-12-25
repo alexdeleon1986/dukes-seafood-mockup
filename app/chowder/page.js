@@ -67,13 +67,13 @@ export default async function Chowder() {
         </div>
       </section>
 
-      <section className="reserve chowder-home">
+      <section className="closer chowder-home">
         <div className="shell">
           <div>
             <h2 className="h-display">Take it <em>home</em></h2>
             <p className="lede">Find the clam, Lobster Mobster, and crab bisque in grocery freezers around the Puget Sound, or have them delivered by Sound Bites.</p>
           </div>
-          <Link href="/frozen-chowders/" prefetch={false} className="btn btn-cream btn-lg">Find it in stores <Arrow /></Link>
+          <Link href="/frozen-chowders/" prefetch={false} className="btn btn-primary btn-lg">Find it in stores <Arrow /></Link>
         </div>
       </section>
     </div>

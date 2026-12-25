@@ -136,7 +136,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="newsletter">
+      <section className="closer newsletter">
         <div className="shell">
           <div>
             <h2 className="h-display">Join the club and dinner&apos;s <em>two-for-one</em></h2>
