@@ -2,7 +2,7 @@
 
 One CSV per tab of the Google Sheet "Duke's Seafood — Website Menus (LIVE)", copied
 from Duke's printed November 2026 menus and Chef Bill's November specials on
-December 24, 2026. `_menus.csv` is the list of menus and `_notices.csv` is the line at
+December 24, 2026 (the kids menu from its page on dukesseafood.com). `_menus.csv` is the list of menus and `_notices.csv` is the line at
 the top of every page.
 
 1. **Updating the sheet.** Paste a CSV over its tab, or use File > Import > Replace
