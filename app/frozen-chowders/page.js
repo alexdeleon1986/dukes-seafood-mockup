@@ -46,7 +46,7 @@ const RETAILERS = [
 
 export default function FrozenChowders() {
   return (
-    <div className="page-simple">
+    <div className="page-simple stack">
       <section className="hero">
         <div className="shell">
           <div>
@@ -89,7 +89,7 @@ export default function FrozenChowders() {
         </div>
       </section>
 
-      <section className="sec alt">
+      <section className="sec">
         <div className="shell-narrow">
           <h2 className="h-display">Find it <em>near you</em></h2>
           <p className="body">Duke&apos;s frozen chowders and bisque are stocked at grocers around the Puget Sound:</p>

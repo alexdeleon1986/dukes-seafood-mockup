@@ -16,7 +16,7 @@ export default async function Chowder() {
   const menu = await getMenu('lunch-dinner-menu');
   const chowders = menu.groups.find((g) => /chowder/i.test(g.title))?.items.filter((it) => it.gf && !/sampler/i.test(it.name)) || [];
   return (
-    <div className="page-chowder">
+    <div className="page-chowder stack">
       <section className="hero">
         <div className="shell">
           <div>

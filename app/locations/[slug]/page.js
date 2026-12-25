@@ -79,7 +79,7 @@ export default async function LocationPage({ params }) {
   const sameClose = loc.weekendClose === CLOSES;
 
   return (
-    <div className="page-loc">
+    <div className="page-loc stack">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(restaurantLd(loc)) }} />
 
       <section className="loc-hero">
@@ -139,7 +139,7 @@ export default async function LocationPage({ params }) {
         </div>
       </section>
 
-      <section className="sec events" id="events">
+      <section className="sec" id="events">
         <div className="shell">
           <div className="sec-head">
             <h2 className="h-display">Private &amp; group <em>dining</em></h2>

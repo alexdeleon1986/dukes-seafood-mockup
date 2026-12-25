@@ -10,7 +10,7 @@ export const metadata = {
 
 export default function DukesVip() {
   return (
-    <div className="page-simple">
+    <div className="page-simple stack">
       <section className="hero hero-text">
         <div className="shell">
           <div>
@@ -35,7 +35,7 @@ export default function DukesVip() {
         </div>
       </section>
 
-      <section className="sec alt">
+      <section className="sec">
         <div className="shell-narrow">
           <h2 className="h-display">What members <em>get</em></h2>
           <div className="benefit">

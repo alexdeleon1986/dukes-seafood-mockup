@@ -35,7 +35,7 @@ const TIMELINE = [
 
 export default function OurStory() {
   return (
-    <div className="page-story">
+    <div className="page-story stack">
       <section className="hero">
         <div className="shell">
           <div>
@@ -91,7 +91,7 @@ export default function OurStory() {
         </div>
       </section>
 
-      <section className="sec story-people">
+      <section className="sec">
         <div className="shell">
           <h2 className="h-display">Duke, John, and the man <em>running the kitchens</em></h2>
           <ul className="people">

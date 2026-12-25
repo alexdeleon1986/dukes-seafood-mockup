@@ -37,6 +37,10 @@ the static copy in `lib/menus.js`, and the VIP form endpoints return 503.
   without them (Green Lake's events contact shows the restaurant's phone).
 - Awards need a source and a year (`lib/awards.js`). Gluten free marks appear only
   where Duke's marks GF.
+- No dollar signs on any menu, discounts included. `lib/price.js` removes them.
+- Full-width sections sit in a wrapper with the `stack` class. It rounds each
+  section's top corners and alternates cream and tan by itself, so don't add lines or
+  tints between sections, and end each one with `var(--sec-end)`.
 - No fake success states. A form that can't send says so.
 - The blue check band and the blue itself are interim until JM signs off.
 
@@ -67,8 +71,9 @@ Web Crypto, no npm dependency).
 
 - One tab per menu, named exactly the menu slug (e.g. `lunch-dinner-menu`).
   Row 1 is headers. Columns: `section | item | description | price | gf | active | sort | veg`.
-- Prices: `$24.90`. For more than one size, name each and separate them with `|`:
-  `Small bowl $16.90 | Large bowl $21.90`. Happy hour discounts are `$3 OFF`.
+- Prices: `24.90`. For more than one size, name each and separate them with `|`:
+  `Small bowl 16.90 | Large bowl 21.90`. Happy hour discounts are `3 OFF`. Duke's
+  doesn't want dollar signs on its menus, so the site removes any that are typed.
 - A row with a section and a description but no item is the small line under that
   section's heading.
 - A `_menus` tab (`slug | name | blurb | note | hidden`) defines the hub.
@@ -94,7 +99,8 @@ Web Crypto, no npm dependency).
   still live only on WordPress (`WP`). Each needs a page or a redirect at cutover.
 - `lib/menus.js`: static menu fallback, generated from `migration/menus/*.csv`, and
   the sheet-first getters.
-- `lib/price.js`: turns a price cell into what the page and the JSON-LD need.
+- `lib/price.js`: turns a price cell into what the page and the JSON-LD need, and
+  keeps dollar signs off every menu.
 - `lib/awards.js`: current awards with source and year. Update when results come in.
 - `photos-unused/`: photos no page uses, kept out of `public/` so they aren't served.
 

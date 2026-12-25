@@ -20,7 +20,7 @@ export const metadata = {
 // the guarantee and the salmon foundation sit inside the story.
 export default function Home() {
   return (
-    <div className="page-home">
+    <div className="page-home stack">
       <section className="hero-video">
         <div className="hv-stage">
           <HeroVideoBackground />
@@ -69,7 +69,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="sec hh-band" id="happy-hour">
+      <section className="sec" id="happy-hour">
         <div className="shell">
           <div className="feature-row flip">
             <div className="photo">

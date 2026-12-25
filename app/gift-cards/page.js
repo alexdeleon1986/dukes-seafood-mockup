@@ -10,7 +10,7 @@ export const metadata = {
 
 export default function GiftCards() {
   return (
-    <div className="page-simple">
+    <div className="page-simple stack">
       <section className="hero">
         <div className="shell">
           <div>
