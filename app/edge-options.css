@@ -1,0 +1,107 @@
+/* PREVIEW ONLY, never merge: three ways for sections to meet, switched by
+   <html data-edge="0|1|2|3">. 0 is the site as it is now. */
+
+/* Shared by 1 to 3: every section has its own flat color, neighbors never match,
+   and there are no hairlines between sections. */
+html:not([data-edge="0"]) {
+  --sand: #e6dbc6;
+  --navy-2: #1d3447;
+}
+html:not([data-edge="0"]) :where(.page-home, .page-loc, .page-story, .page-chowder, .page-simple) {
+  & > section { position: relative; border-top: 0; }
+  & > section:nth-of-type(even) { --g: var(--sand); --up: var(--cream); }
+  & > section:nth-of-type(odd) { --g: var(--cream); --up: var(--sand); }
+  & > section:not(:first-of-type) { background: var(--g); }
+}
+html:not([data-edge="0"]) {
+  .page-home > .reserve { --g: var(--navy-2); --up: var(--ink); }
+  .page-home > #locations { --up: var(--navy-2); }
+  .page-home > .newsletter { --g: var(--navy-2); --up: var(--sand); }
+  .page-loc > .reserve { --g: var(--ink); --up: var(--cream); }
+  .page-loc > .events { --up: var(--ink); }
+  .page-story > .story-quote { --g: var(--ink); --up: var(--sand); }
+  .page-story > .story-source { --up: var(--ink); }
+  .page-story > .story-foundation { --g: var(--navy-2); --up: var(--sand); }
+  .page-chowder > .chowder-home { --g: var(--navy-2); --up: var(--cream); }
+  .story-quote .check-band { display: none; }
+  .foundation-row h3.h-display { font-size: clamp(24px, 2.4vw, 30px); }
+}
+
+/* 1 Rounded: each section is a sheet with rounded shoulders, laid over the last */
+html[data-edge="1"] {
+  --R: clamp(26px, 3.4vw, 48px);
+  :is(.page-home, .page-loc, .page-story, .page-chowder, .page-simple) > section { padding-bottom: calc(var(--sec-y) + var(--R)); }
+  :is(.page-home, .page-loc, .page-story, .page-chowder, .page-simple) > section:not(:first-of-type) { margin-top: calc(var(--R) * -1); border-radius: var(--R) var(--R) 0 0; }
+  .page-home > .hero-video, .page-story > .story-quote { padding-bottom: var(--R); }
+  .footer { position: relative; margin-top: calc(var(--R) * -1); border-radius: var(--R) var(--R) 0 0; overflow: hidden; }
+  @media (max-width: 768px) {
+    .hv-content { margin-top: calc(var(--R) * -1); border-radius: var(--R) var(--R) 0 0; background: var(--ink); }
+  }
+}
+
+/* 2 Curved: sections meet on one long, shallow arc */
+html[data-edge="2"] {
+  --H: clamp(20px, 3.4vw, 54px);
+  :is(.page-home, .page-loc, .page-story, .page-chowder, .page-simple) > section { padding-bottom: calc(var(--sec-y) + var(--H) * .6); }
+  .page-home > .hero-video { padding-bottom: var(--H); }
+  .page-story > .story-quote { padding-bottom: 0; }
+  :is(.page-home, .page-loc, .page-story, .page-chowder, .page-simple) > section:not(:first-of-type)::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: calc(100% - 1px);
+    height: var(--H);
+    background: var(--g);
+    clip-path: ellipse(56% 100% at 50% 100%);
+  }
+  @media (max-width: 768px) {
+    .hv-content::before { content: ''; position: absolute; left: 0; right: 0; bottom: calc(100% - 1px); height: var(--H); background: var(--ink); clip-path: ellipse(56% 100% at 50% 100%); }
+  }
+}
+
+/* 3 Awning: the section above hangs over the next one in a small scallop */
+html[data-edge="3"] {
+  --s: clamp(11px, 1.1vw, 16px);
+  :is(.page-home, .page-loc, .page-story, .page-chowder, .page-simple) > section:not(:first-of-type)::before {
+    content: '';
+    position: absolute;
+    inset: -1px 0 auto;
+    height: calc(var(--s) + 1px);
+    background: radial-gradient(circle at 50% 0, var(--up) calc(var(--s) - .4px), transparent calc(var(--s) + .4px)) 50% 0 / calc(var(--s) * 2) 100% repeat-x;
+  }
+  @media (max-width: 768px) {
+    .hv-media {
+      margin-bottom: calc(var(--s) * -1);
+      mask: linear-gradient(#000 0 0) 0 0 / 100% calc(100% - var(--s)) no-repeat, radial-gradient(circle at 50% 0, #000 calc(var(--s) - .4px), transparent calc(var(--s) + .4px)) 50% 100% / calc(var(--s) * 2) var(--s) repeat-x;
+    }
+    .hv-content { padding-top: 38px; }
+  }
+}
+
+/* The switch */
+.edge-switch {
+  position: fixed;
+  left: 50%;
+  bottom: max(14px, env(safe-area-inset-bottom));
+  z-index: 300;
+  display: flex;
+  max-width: calc(100vw - 20px);
+  padding: 4px;
+  transform: translateX(-50%);
+  border-radius: 999px;
+  background: #fffdf9;
+  box-shadow: 0 2px 6px rgba(17, 32, 46, .18), 0 10px 30px rgba(17, 32, 46, .28);
+}
+.edge-switch button {
+  min-height: 44px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  font-size: 15px;
+  white-space: nowrap;
+  color: var(--ink);
+  cursor: pointer;
+}
+.edge-switch button[aria-pressed="true"] { background: var(--blue); color: #fff; }

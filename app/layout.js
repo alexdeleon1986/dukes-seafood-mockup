@@ -1,9 +1,11 @@
 import { Newsreader, Geist, JetBrains_Mono } from 'next/font/google';
 import Script from 'next/script';
 import './globals.css';
+import './edge-options.css';
 import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import SiteNotices from '@/components/SiteNotices';
+import EdgeSwitch from '@/components/EdgeSwitch';
 import { getNotices } from '@/lib/menus';
 import { pacificNow } from '@/lib/hours';
 import { jsonLd } from '@/lib/site';
@@ -80,7 +82,7 @@ export default async function RootLayout({ children }) {
     publisher: { '@id': 'https://dukesseafood.com/#organization' },
   };
   return (
-    <html lang="en" className={`${serif.variable} ${sans.variable} ${mono.variable}`}>
+    <html lang="en" data-edge="1" suppressHydrationWarning className={`${serif.variable} ${sans.variable} ${mono.variable}`}>
       <body>
         {GA_ID && (
           <>
@@ -101,6 +103,7 @@ gtag('config', '${GA_ID}');`}
         {/* Not "main": menu sections use their titles as ids, and Kids has a "Main". */}
         <main id="content" tabIndex={-1}>{children}</main>
         <Footer />
+        <EdgeSwitch />
       </body>
     </html>
   );
