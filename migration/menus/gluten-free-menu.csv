@@ -1,15 +1,31 @@
-section,item,description,price,gf,active,sort
-Lunch & Dinner,Dungeness Crab Dip,"Havarti, Boursin cheese, roasted garlic, spinach, Walla Walla sweet onions & dipping chips.",$24.90,TRUE,TRUE,10
-Lunch & Dinner,Chilled Prawn Cocktail Veracruz,,$11.90,TRUE,TRUE,20
-Lunch & Dinner,Dungeness Crabby Deviled Egg,Cage-free local egg with fresh Dungeness Crab.,$8.90,TRUE,TRUE,30
-Lunch & Dinner,Maple Bacon Seafood Bites,Bacon-wrapped Wild Mexican Prawn & Alaska Weathervane Scallop with herb maple butter sauce.,$9.90,TRUE,TRUE,40
-Lunch & Dinner,Smoked Salmon Deviled Egg,"Smoked Wild Alaska Salmon, fresh dill, capers.",$8.90,TRUE,TRUE,50
-Lunch & Dinner,Award Winning Clam Chowder,"All natural, New England style with nitrite-free bacon, creamy and herby.",$16.90/$21.90/$26.90,TRUE,TRUE,60
-Lunch & Dinner,Dinghy Sized Chowder Samplers,,$5.40/$9.90/$14.90,TRUE,TRUE,70
-Lunch & Dinner,Lobster Mobster Pernod Chowder,"Nova Scotia Lobster meat, Argentinean Red Shrimp, sweet potatoes.",$16.90/$21.90/$26.90,TRUE,TRUE,80
-Lunch & Dinner,North By Northwest Seafood Chowder,"Wild Alaska Salmon, Halibut & Cod, Steamer Clams - cioppino style.",$16.90/$21.90/$26.90,TRUE,TRUE,90
-Lunch & Dinner,Wild Alaska Smoked Salmon Chowder,"Duke's custom smoked Wild Alaska Coho Salmon with dill, fresh herbs, baby red potatoes.",$14.90/$19.90,TRUE,TRUE,100
-Lunch & Dinner,Vegan Veggie Stew,"Sauteed vegetables, caramelized peppers and onions, organic roasted potatoes, garlic, herbs in tomato broth. Vegan and gluten free.",$24.90,TRUE,TRUE,110
-Dessert,Enticingly Refreshing Sorbet,"By Lopez Island Creamery, ask your server for today's selections",$6.90,TRUE,TRUE,10
-Dessert,What's Up Duke?!? Carrot Cake,"Dense, moist and tasty with cream cheese frosting and a tangy raspberry coulis",$11.90,TRUE,TRUE,20
-Drinks,Ghostfish Brewing Co.,Gluten free beer,,TRUE,TRUE,10
+section,item,description,price,gf,active,sort,veg
+Appeteasers & Tiny Bites,Dungeness Crab Dip,"Havarti, Boursin cheese, roasted garlic, spinach, Walla Walla sweet onions & dipping chips",$24.90,TRUE,TRUE,10,
+Appeteasers & Tiny Bites,Smoked Salmon Deviled Egg,"Smoked Wild Alaska Salmon, fresh dill, capers",$8.90,TRUE,TRUE,20,
+Appeteasers & Tiny Bites,Dungeness Crabby Deviled Egg,Cage-free local egg with fresh Dungeness Crab,$9.90,TRUE,TRUE,30,
+Appeteasers & Tiny Bites,Maple Bacon Seafood Bites,Nitrite-free bacon wrapped Wild Mexican Prawn & Alaska Weathervane Scallop with an herb maple butter sauce,$9.90,TRUE,TRUE,40,
+Appeteasers & Tiny Bites,Chilled Prawn Cocktail Veracruz,"Served ceviche style with herb marinated, grilled and chopped Wild Mexican Pacific Prawns, cucumber pico, tomato",$11.90,TRUE,TRUE,50,
+Champion Chowders,,The sourdough bread bowl is not gluten free,,,TRUE,0,
+Champion Chowders,Award Winning Clam Chowder,"All natural, New England style with nitrite-free bacon, creamy and herby",Small bowl $16.90 | Large bowl $21.90 | Tureen $26.90,TRUE,TRUE,10,
+Champion Chowders,Wild Alaska Smoked Salmon Chowder,"Duke's custom smoked Wild Alaska Coho Salmon with dill, fresh herbs, baby red potatoes",Small bowl $16.90 | Large bowl $21.90 | Tureen $26.90,TRUE,TRUE,20,
+Champion Chowders,Lobster Mobster Pernod Chowder,"Cold Water Nova Scotia Lobster meat, Argentinean Red Shrimp, sweet potatoes",Small bowl $16.90 | Large bowl $21.90 | Tureen $26.90,TRUE,TRUE,30,
+Champion Chowders,North By Northwest Seafood Chowder,"Wild Alaska Salmon, Halibut & Cod, Steamer Clams, cioppino style",Small bowl $16.90 | Large bowl $21.90 | Tureen $26.90,TRUE,TRUE,40,
+Champion Chowders,Dinghy Sized Chowder Samplers,,Single $5.40 | Double $9.90 | Triple $14.90 | Quad $18.90,TRUE,TRUE,50,
+Champion Chowders,Vegan Veggie Stew,"Sautéed vegetables, caramelized peppers and onions, organic roasted potatoes, garlic, organic herbs, in a roasted tomato broth",$24.90,TRUE,TRUE,60,TRUE
+Salads,Cosmic Wild Mixed Greens Salad,"Organic mixed greens, Rogue Creamery bleu cheese crumbles, Cosmic Crisp WA apples, Amy's candied pecans, tarragon vinaigrette",Starter $16.90 | Entree $21.90,TRUE,TRUE,10,TRUE
+Salads,Sweet Caper Spinach Salad,"Baby spinach, sweet caper vinaigrette, nitrite-free bacon, toasted almonds, chopped egg, diced tomatoes, Parmesan/Asiago",Starter $16.90 | Entree $21.90,TRUE,TRUE,20,
+Salads,Wild & Bleu Blackened Salmon Salad,"Lightly blackened Wild Salmon with Oregon blueberries, Rogue Creamery bleu cheese, Amy's candied pecans, organic field greens and romaine, bleu cheese dressing*",Half $27.90 | Full $36.90,TRUE,TRUE,30,
+Salads,"""Un""Chopped Seafood Salad","Skewered and seared Wild Alaska Weathervane Scallops and Wild Mexican Prawns, fresh romaine and Napa cabbage, with cashews, avocado, tomato, feta, garlic-basil-lemon-olive oil dressing. Try it Duke's way, chopped and tossed",Half $29.90 | Full $36.90,TRUE,TRUE,40,
+Salads,Dungeness Crab & Prawn Louie Louie,"Fresh Dungeness Crab and chilled Wild Mexican Pacific Prawns with fresh chopped romaine and iceberg, with Duke's 2000 island dressing, asparagus, cucumbers and heirloom tomato, pickled red onions and sweet peppers, avocado and deviled egg",$36.90,TRUE,TRUE,50,
+Salmon & Halibut,Colonel Mustard Wild Salmon,"Pan seared Wild Alaska Salmon with organic herbs, served with a French Dijon cream sauce*",$45.90,TRUE,TRUE,10,
+Salmon & Halibut,Tantalizing Silky Pan Seared Salmon,"Ginger and basil encrusted, pan seared with organic fresh herbs and Grand Marnier with a balsamic infused beurre blanc*",$46.90,TRUE,TRUE,20,
+Salmon & Halibut,It's So Dreamy Parmesan Halibut,Parmesan/Asiago encrusted fresh Kodiak Island Halibut with a lemon caper butter sauce,$49.90,TRUE,TRUE,30,
+Chef Bill's Specials,Smoked Salmon Street Corn Dip,"Duke's custom smoked Wild Alaska Salmon with Tillamook white cheddar and cotija cheeses, roasted poblano pepper, jalapeno, organic corn and spices, served with house fried non-GMO corn tortilla chips",$19.90,TRUE,TRUE,10,
+Chef Bill's Specials,Autumn Harvest Salmon Salad,"Broiled Wild Alaska Coho Salmon with a whole grain French mustard and honey glaze, Cosmic Crisp WA apples, Tillamook extra sharp white cheddar, toasted pumpkin seeds, dried cranberries and nitrite-free bacon with organic field greens and fresh romaine, maple-cider dressing",Half $27.90 | Full $34.90,TRUE,TRUE,20,
+Chef Bill's Specials,Smoked Black Pepper Crusted Filet Mignon,"6oz center cut Filet Mignon served with a luxurious Cognac and smoked pepper Dijon cream sauce, grass-fed beef tallow caramelized sweet onions, organic potatoes and fresh vegetable*",$56.90,TRUE,TRUE,30,
+Dessert,What's Up Duke?!? Carrot Cake,"Dense, moist, and tasty with a delicious sweetness from our yummy cream cheese frosting, served with a tangy raspberry coulis",$11.90,TRUE,TRUE,10,
+Dessert,Enticingly Refreshing Sorbet,By Lopez Island Creamery. Ask your server for today's selections,$6.90,TRUE,TRUE,20,
+"Beer, Cider & Hard Seltzer",Ghostfish Brewing Co.,Gluten free beer,,TRUE,TRUE,10,
+"Beer, Cider & Hard Seltzer",Yonder Cider,,,TRUE,TRUE,20,
+"Beer, Cider & Hard Seltzer",Incline Blackberry Cider,,,TRUE,TRUE,30,
+"Beer, Cider & Hard Seltzer",High Noon Peach,,,TRUE,TRUE,40,
+"Beer, Cider & Hard Seltzer",Topo Chico Straw/Guava,,,TRUE,TRUE,50,

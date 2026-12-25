@@ -1,17 +1,18 @@
-section,item,description,price,gf,active,sort
-Tasty Margarita,Strawberry Mint Slightly Spicy Margarita,,$16.90,,TRUE,10
-Seafood Starter,Chilled Prawn Cocktail Veracruz,,$10.90,,TRUE,10
-Appeteaser,Smoked Salmon Street Corn Dip,,$19.90,,TRUE,10
-Champion Chowder,Wild Alaska Smoked Salmon Chowder,"Duke's custom smoked Wild Alaska Coho Salmon with dill, fresh herbs, baby red potatoes",$14.90/$19.90,,TRUE,10
-Eat Your Greens,Dungeness Crab & Prawn Louie Louie,,$36.90,,TRUE,10
-100% Sustainable Seafood,Smoked Salmon Pesto Pappardelle,,$34.90,,TRUE,10
-100% Sustainable Seafood,Ultimate Fisherman's Favorite,,$44.90,,TRUE,20
-Local Grass Fed Filet Mignon,Smoked Black Pepper Crusted Filet Mignon,,$56.90,,TRUE,10
-Divine Dessert,Mixed Berry White Chocolate Mousse Shortcake Parfait,,$14.90,,TRUE,10
-"Hook, Line & Land Lunch Specials (Mon-Fri)",Crispy Dijon Chicken Sandwich,,$22.90,,TRUE,10
-"Hook, Line & Land Lunch Specials (Mon-Fri)",Hot Honey Wild Salmon Sandwich,,$23.90,,TRUE,20
-"Hook, Line & Land Lunch Specials (Mon-Fri)",Wild Mexican Prawn Po' Boy,,$22.90,,TRUE,30
-Boutique Washington Wine Feature,Bookwalter Foreshadow Cabernet Sauvignon,,$15.90/$19.90/$58,,TRUE,10
-Boutique Washington Wine Feature,Bookwalter READERS Chardonnay,,$14.90/$18.90/$54,,TRUE,20
-Boutique Washington Wine Feature,Bookwalter READERS Sauvignon Blanc,,$14.90/$18.90/$54,,TRUE,30
-Boutique Washington Wine Feature,"Bookwalter ""Conflict"" Red Blend",,Btl $66,,TRUE,40
+section,item,description,price,gf,active,sort,veg
+Champagne Time!!,Moët & Chandon Brut Imperial,"Champagne, France. Bright fruitiness with a seductive palate and elegant maturity",Flute $19.90 | Bottle $118,,TRUE,10,
+Bourbon & Brown,"Woodinville ""Whiskey Business""","Local Woodinville Whiskey Co. 6 year aged bourbon, Averna Italian Amaro, Giffard Crème de Mûre, Scrappy's Chocolate Bitters, orange peel",$16.90,,TRUE,10,
+Appeteaser,Smoked Salmon Street Corn Dip,"Duke's custom smoked Wild Alaska Salmon with Tillamook white cheddar and cotija cheeses, roasted poblano pepper, jalapeno, organic corn and spices, served with house fried non-GMO corn tortilla chips",$19.90,TRUE,TRUE,10,
+Champion Chowder,Wild Alaska Smoked Salmon Chowder,"Duke's custom smoked Wild Alaska Coho Salmon with dill, fresh herbs, and baby red potatoes",Small bowl $16.90 | Large bowl $21.90,TRUE,TRUE,10,
+Eat Your Greens,Autumn Harvest Salmon Salad,"Broiled Wild Alaska Coho Salmon with a whole grain French mustard and honey glaze, Cosmic Crisp WA apples, Tillamook extra sharp white cheddar, toasted pumpkin seeds, dried cranberries and nitrite-free bacon with organic field greens and fresh romaine, maple-cider dressing",Half $27.90 | Full $34.90,TRUE,TRUE,10,
+Seafood,Holy Crabby BLT,"Sweet and succulent Bairdi crab meat with French mustard aioli, crisp bacon, tomato and bibb lettuce on grilled sourdough, served with non-GMO French fries",$34.90,,TRUE,10,
+Seafood,"""Prawn-To-Be-Wild"" Pasta Tagliatelle","Wild Mexican Pacific Prawns with red bell pepper, crimini mushrooms, English peas, fresh spinach, teardrop tomatoes simmered in a light, velvety sauce, with freshly grated Parmesan and Asiago cheeses",$28.90,,TRUE,20,
+Soon-To-Be-Sold-Out Ribs,,"We only serve these for a few months every year, so get 'em while you can!",,,TRUE,0,
+Soon-To-Be-Sold-Out Ribs,Soon-To-Be-Sold-Out BBQ Pork Ribs,Full rack of pork ribs basted with our to-die-for smoky-sweet BBQ sauce served with housemade creamy slaw and our scrumptious cavatappi mac 'n cheese,$39.90,,TRUE,10,
+Soon-To-Be-Sold-Out Ribs,Ultimate BBQ Rib Mixed Grill,"1/2 rack of baby back pork ribs seasoned with our irresistible BBQ sauce, a skewer of our grilled jumbo Wild Prawns, fresh seasonal vegetable, and a side of our scrumptious Lobster cavatappi mac 'n cheese",$41.90,,TRUE,20,
+Grass Fed Filet Mignon,Smoked Black Pepper Crusted Filet Mignon,"6oz center cut Filet Mignon served with a luxurious Cognac and smoked pepper Dijon cream sauce, grass-fed beef tallow caramelized sweet onions, organic potatoes and fresh vegetable*",$56.90,TRUE,TRUE,10,
+"Hook, Line & Land Lunch Specials",,Monday through Friday,,,TRUE,0,
+"Hook, Line & Land Lunch Specials",Half Bacon Gouda Burger Melt,"¼ lb local Royal Ranch beef patty, nitrite-free bacon, gouda cheese, balsamic red onion, sauteed mushrooms, French mustard aioli on grilled rosemary bread, French fries + dinghy Smoked Salmon Chowder",$23.90,,TRUE,10,
+"Hook, Line & Land Lunch Specials",Crispy Chicken Katsu Sando,Panko crusted organic chicken cutlet with Katsu sauce and toasted sesame homemade slaw on a grilled Grand Central Bakery French roll + mini Caesar salad + dinghy of Clam Chowder,$23.90,,TRUE,20,
+"Hook, Line & Land Lunch Specials",Hot Honey Wild Salmon Sandwich,"Blackened Wild Alaska Salmon, pickled peppers, lightly dressed organic spring mix and chipotle aioli, with a mini wild mixed greens bleu cheese salad with almonds and blueberries, and a dinghy of Award-Winning Clam Chowder",$24.90,,TRUE,30,
+California Wine Feature,Faust Cabernet Sauvignon,"Napa Valley. Aged 20 months in 100% new French oak barrels, incredibly rich and bold with concentrated fruit flavors and a lingering finish",6oz $19.90 | 9oz $25.90 | Bottle $84,,TRUE,10,
+California Wine Feature,Flowers Chardonnay,"Sonoma Coast. Sourced from their organically farmed estate vineyard, Camp Meeting Ridge, and other family owned vineyards that share their farming philosophy and commitment to highlighting the purity of the coastal sites",6oz $17.90 | 9oz $22.90 | Bottle $62,,TRUE,20,

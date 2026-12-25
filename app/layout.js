@@ -3,14 +3,24 @@ import Script from 'next/script';
 import './globals.css';
 import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
+import SiteNotices from '@/components/SiteNotices';
+import { getNotices } from '@/lib/menus';
+import { pacificNow } from '@/lib/hours';
+import { jsonLd } from '@/lib/site';
+
+// Every page re-reads the sheet at most once an hour, because the header line
+// (promo, holiday hours) and the footer's menu list come from it.
+export const revalidate = 3600;
 
 const serif = Newsreader({ subsets: ['latin'], weight: ['400','500'], style: ['normal','italic'], variable: '--font-serif', display: 'swap' });
-const sans = Geist({ subsets: ['latin'], weight: ['300','400','500'], variable: '--font-sans', display: 'swap' });
-const mono = JetBrains_Mono({ subsets: ['latin'], weight: ['400','500'], variable: '--font-mono', display: 'swap' });
+const sans = Geist({ subsets: ['latin'], weight: ['400','500'], variable: '--font-sans', display: 'swap' });
+const mono = JetBrains_Mono({ subsets: ['latin'], weight: '400', variable: '--font-mono', display: 'swap' });
+
+export const viewport = { themeColor: '#f2ebdf' };
 
 export function generateMetadata() {
-  // 2.3 — keep the Vercel preview deploys out of the index. Only the production
-  // domain should ever be crawlable.
+  // Keeps Vercel preview deploys out of the index. The production build is also
+  // served at a public vercel.app address, which next.config.mjs marks noindex.
   const isProd = process.env.VERCEL_ENV === 'production';
   return {
     metadataBase: new URL('https://dukesseafood.com'),
@@ -42,7 +52,8 @@ export function generateMetadata() {
   };
 }
 
-export default function RootLayout({ children }) {
+export default async function RootLayout({ children }) {
+  const notices = await getNotices();
   // GA4: set NEXT_PUBLIC_GA_ID (G-XXXXXXX) in Vercel env to enable. Inert until then.
   const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
   const orgLd = {
@@ -84,10 +95,13 @@ gtag('config', '${GA_ID}');`}
             </Script>
           </>
         )}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgLd) }} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteLd) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(orgLd) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(siteLd) }} />
+        <a href="#content" className="skip-link">Skip to content</a>
+        <SiteNotices notices={notices} today={pacificNow().ymd} />
         <Nav />
-        {children}
+        {/* Not "main": menu sections use their titles as ids, and Kids has a "Main". */}
+        <main id="content" tabIndex={-1}>{children}</main>
         <Footer />
       </body>
     </html>

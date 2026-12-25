@@ -26,18 +26,19 @@ export async function POST(request) {
     return Response.json({ ok: false, error: 'bad_request' }, { status: 400 });
   }
 
-  const { first, email, month, day, year, loc } = body || {};
+  const { first, email, month, day, loc } = body || {};
   if (!first || !email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return Response.json({ ok: false, error: 'invalid_input' }, { status: 422 });
   }
 
   // TODO: confirm these input_N IDs against the live VIP form in GF admin.
+  // Birth year isn't collected (nobody needs it to send a birthday entree), so
+  // input_5 is left out. If the live form requires it, make it optional there.
   const payload = {
     input_1: first,
     input_2: email,
     input_3: month,
     input_4: day,
-    input_5: year,
     input_6: loc,
   };
 

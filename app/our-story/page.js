@@ -1,146 +1,147 @@
+import Image from 'next/image';
+import { GUARANTEE } from '@/lib/awards';
+import { FOUNDATION_URL, YEARS } from '@/lib/site';
+import { Arrow } from '@/components/icons';
+
 export const metadata = {
   title: "Our Story — Duke's Seafood",
-  description: "Duke Moscrip opened the first Duke's in 1977. Nearly fifty years on, the salmon still comes off the same Alaska boats and the chowder uses the same recipe. Family-owned since 1977.",
+  description: "Duke Moscrip opened the first Duke's on Queen Anne in 1977 with cigar boxes for a register. His son John runs the company now. The story so far, year by year.",
   alternates: { canonical: '/our-story/' },
 };
 
 const PEOPLE = [
   { name: 'Duke Moscrip', role: 'Founder', photo: '/images/duke-portrait-2015.jpg', bio: 'Opened the original Duke\u2019s on Queen Anne in 1977. Sources the ingredients with John and Chef Bill, and has been out on the Alaska boats and docks himself.', pos: 'center top' },
-  { name: 'John Moscrip', role: "CEO & Partner · Duke\u2019s Son", photo: '/images/duke-john-bar.jpg', bio: 'Took over running the company. Day-to-day operations, sourcing relationships, the foundation work. Helped launch the Dukes Damsel on a Train Foundation in 2025.', pos: '85% center' },
+  { name: 'John Moscrip', role: 'CEO, partner, and Duke\u2019s son', photo: '/images/duke-john-bar.jpg', bio: 'Runs the day-to-day operations and the sourcing relationships. He and Duke help run the Duke\u2019s Damsel on a Train Foundation.', pos: '85% center' },
   { name: 'Alan Caraco', role: 'Director of Culinary', photo: '/images/alan-caraco.jpg', bio: 'Runs the kitchens across all six restaurants. Develops the seasonal menu alongside Chef Bill\u2019s specials.', pos: 'center' },
 ];
 
+// Dates and facts follow Duke's own timeline at dukesseafood.com/history/
+// (read December 24, 2026); the foundation's from dukesdamselonatrain.com.
 const TIMELINE = [
-  ['1977', "Duke\u2019s Bar & Grill opens on Queen Anne.", 'Two blocks from the Seattle Center. Chalkboard menu, eclectic food, cigar boxes for a register.'],
-  ['1978', "The original Duke\u2019s Bellevue follows.", 'The success of Queen Anne pulls a second location across the lake. It later closed; Bellevue returns in 2017.'],
-  ['1989', 'The first Chowder House opens on South Lake Union.', 'The prototype for everything that follows. The chowder recipe goes on the menu and stays on the menu.'],
-  ['1990', "Duke\u2019s Green Lake opens.", 'Right on the lake, with a deck that stays open most of the year.'],
+  ['1977', 'Duke\u2019s Bar & Grill opens on Queen Anne.', 'Two blocks from the Seattle Center. Chalkboard menu, eclectic food, cigar boxes for a register.'],
+  ['1978', 'The original Duke\u2019s Bellevue follows.', 'Guests across the lake are already asking for the clam chowder. It runs until the lease is lost in 1994.'],
+  ['1987', 'Duke wants to buy the Mariners.', 'He floats the idea and the fans rally behind it. He stays in the restaurant business.'],
+  ['1989', 'The first Chowder House opens on South Lake Union.', 'Views up the lake, a dock for guests who come by boat, and chowder at the center of the menu.'],
+  ['1990', 'Duke\u2019s Green Lake opens.', 'Across from the lake, with an umbrella-covered patio facing the walkers and the bikers.'],
+  ['1990', 'Duke tries fancy.', 'Duke\u2019s Yacht Club has white tablecloths and a spot just down the lake from the Chowder House. Guests let him know they\u2019d rather have the Chowder House.'],
   ['2005', 'Kent Station opens.', 'Inside the Kent Station center, with a patio and free parking.'],
   ['2006', 'Tacoma Waterfront opens on Ruston Way.', 'Built on pilings over Puget Sound. The water at your shoulder, Mount Rainier in the window.'],
   ['2008', 'Southcenter opens at Westfield Mall.', 'Full menu, full bar, a big patio, easy to reach from anywhere south of Seattle.'],
-  ['2017', 'Duke\u2019s returns to Bellevue.', 'A showpiece room in Lincoln Square South, and the name becomes Duke\u2019s Seafood & Chowder.'],
-  ['2019', 'South Lake Union moves up the lake.', 'The Chowder House relocates to a larger second-floor waterfront spot, and Dockside at Duke\u2019s opens below it as the first event venue.'],
-  ['2025', 'The Dukes Damsel on a Train Foundation launches.', 'A foundation to fund habitat restoration for wild Pacific salmon.'],
+  ['2017', 'Duke\u2019s returns to Bellevue.', 'A showpiece room in Lincoln Square South, twenty-three years after the first one closed.'],
+  ['2019', 'South Lake Union moves up the lake.', 'Into the old Yacht Club building, on the second floor, with Dockside at Duke\u2019s below it as the first event venue.'],
+  ['2022', 'The Duke\u2019s Damsel on a Train Foundation starts.', 'With Damsel Cellars and Pat Monahan of the band Train, to raise money for wild salmon in the Pacific Northwest.'],
+  ['2023', 'Up River Red goes on the wine list.', 'A Candy Mountain red whose proceeds go to wild salmon. Up River White joins it a year later.'],
 ];
 
 export default function OurStory() {
   return (
-    <>
+    <div className="page-story">
       <section className="hero">
         <div className="shell">
           <div>
-            <h1 className="h-display">Nearly fifty years on, the chowder hasn&apos;t changed and <em>neither have the boats</em></h1>
-            <p className="lede">Duke opened the first restaurant in 1977 with cigar boxes for a register. His son John runs the company now. The salmon still comes off the same Alaska boats.</p>
+            <h1 className="h-display">The register was a cigar box, and <em>the family still runs the place</em></h1>
+            <p className="lede">Duke Moscrip opened the first restaurant in 1977. His son John runs the company now, and there are six Duke&apos;s around Puget Sound.</p>
           </div>
-          <div className="photo imgfill" style={{ aspectRatio: '4/5' }}>
-            <img src="/images/duke-amy-jm-dock.jpg" alt="Duke, Amy, and John Moscrip on the dock" style={{ objectPosition: 'center' }} />
+          <div className="photo">
+            <Image src="/images/duke-amy-jm-dock.jpg" alt="Duke, Amy, and John Moscrip on a dock" fill sizes="(max-width: 880px) 100vw, 50vw" preload fetchPriority="high" />
           </div>
         </div>
       </section>
 
-      {/* Beginning */}
-      <section className="sec about">
+      <section className="sec story-start">
         <div className="shell">
           <div>
-            <p className="eyebrow">The beginning · Queen Anne, 1977</p>
             <h2 className="h-display">Duke wanted somewhere <em>less formal</em>, so in 1977 he went and opened it</h2>
+            <p>Duke Moscrip broke away from a partnership at Ray&apos;s Boathouse and opened the first Duke&apos;s Bar &amp; Grill on Queen Anne, two blocks from the Seattle Center. Cigar boxes stood in for a register because nobody had time to set up a real one yet.</p>
+            <p>He wanted a hangout. Quality, but no fuss. That tension between casual and serious has run through every Duke&apos;s since.</p>
           </div>
-          <div>
-            <p style={{ marginBottom: 16 }}>Duke Moscrip broke away from a partnership at Ray&apos;s Boathouse and opened the first Duke&apos;s Bar &amp; Grill on Queen Anne in 1977. Two blocks from the Seattle Center. Cigar boxes for a register because nobody had time to set up a real one yet.</p>
-            <p style={{ marginBottom: 16 }}>He wanted a hangout. Quality, but no fuss. That tension between casual and serious has run through every Duke&apos;s since.</p>
-            <p style={{ fontFamily: 'var(--serif)', fontSize: 21, fontStyle: 'italic', color: 'var(--ink)', borderLeft: '3px solid var(--brass)', paddingLeft: 22, marginTop: 12 }}>No cash register, just a cigar box on the counter. Some of that hangout spirit never left.</p>
+          <div className="story-photos">
+            <figure>
+              <Image src="/images/dukes-storefront-crew.jpg" alt="The first Duke's, with a blue checked awning reading Dining and Drinking and a camera crew on the sidewalk" width={528} height={350} sizes="(max-width: 880px) 100vw, 528px" />
+              <figcaption>The first Duke&apos;s, on Queen Anne. The check was already on the awning.</figcaption>
+            </figure>
+            <figure>
+              <Image src="/images/duke-vintage.jpg" alt="An early black and white portrait of Duke Moscrip in a shirt and tie" width={777} height={1103} sizes="(max-width: 880px) 40vw, 220px" />
+              <figcaption>Duke, early on.</figcaption>
+            </figure>
           </div>
         </div>
       </section>
 
-      {/* Pull quote */}
-      <section className="reserve">
-        <div className="shell" style={{ display: 'block', textAlign: 'center' }}>
-          <p style={{ fontFamily: 'var(--mono)', fontSize: 12, letterSpacing: '0.3em', color: 'var(--brass)', marginBottom: 28 }}>⌁ &nbsp; ⌁ &nbsp; ⌁</p>
-          <blockquote style={{ fontFamily: 'var(--serif)', fontSize: 'clamp(28px, 3.6vw, 48px)', fontStyle: 'italic', lineHeight: 1.25, maxWidth: 900, margin: '0 auto', color: 'var(--cream)' }}>
-            I personally guarantee that you&apos;ll enjoy your meal, or you don&apos;t pay.
+      <section className="story-quote">
+        <div className="check-band" aria-hidden="true" />
+        <div className="shell">
+          <blockquote>
+            <p>{GUARANTEE.quote}</p>
+            <footer>Duke Moscrip, founder</footer>
           </blockquote>
-          <p style={{ fontFamily: 'var(--mono)', fontSize: 11, letterSpacing: '0.22em', textTransform: 'uppercase', color: 'var(--brass)', marginTop: 32 }}>Duke Moscrip · Founder</p>
         </div>
       </section>
 
-      {/* Sourcing */}
-      <section className="sec menus">
+      <section className="sec story-source">
         <div className="shell">
-          <div className="photo imgfill" style={{ aspectRatio: '1278/1760' }}>
-            <img src="/images/duke-rockfish.jpg" alt="Duke Moscrip fishing for rockfish in Alaska" />
+          <div className="photo">
+            <Image src="/images/duke-net.jpg" alt="Duke Moscrip kneeling on a fishing boat beside a net full of fish" fill sizes="(max-width: 880px) 100vw, 60vw" />
           </div>
           <div>
-            <p className="eyebrow">The sourcing · Wild Alaska, since the nineties</p>
-            <h2 className="h-display">We&apos;ve bought from the <em>same Alaska boats</em> for thirty years</h2>
-            <p style={{ marginTop: 20, marginBottom: 16, color: 'var(--ink-soft)' }}>For more than three decades, our wild salmon has come from the same small, family-run Alaska fishing operations. Duke has been out on the boats and the Alaska docks himself.</p>
-            <p style={{ marginBottom: 16, color: 'var(--ink-soft)' }}>Alaska is the only US state with sustainability written directly into its constitution, required since statehood in 1959. That&apos;s the law our suppliers fish under.</p>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 20, marginTop: 32, borderTop: '1px solid var(--line)', paddingTop: 28 }}>
-              {[['30+', 'Years sourcing from Alaska'], ['100%', 'Sustainable seafood'], ['6', 'Dining rooms, one supply chain']].map(([n, l]) => (
-                <div key={n}>
-                  <div style={{ fontFamily: 'var(--serif)', fontSize: 40, color: 'var(--ink)', lineHeight: 1 }}>{n}</div>
-                  <div style={{ fontFamily: 'var(--mono)', fontSize: 10, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--brass-dark)', marginTop: 10 }}>{l}</div>
-                </div>
-              ))}
-            </div>
+            <h2 className="h-display">Duke goes up to Alaska to <em>meet the boats himself</em></h2>
+            <p>He has spent decades making the trip to see how his salmon and halibut are caught and handled. On one of them, years back, his favorite captain held up a halibut that was too small, called it &ldquo;not Dukeworthy,&rdquo; and said to toss it back. The word stuck. Duke&apos;s still uses it for the fishermen and farmers it buys from.</p>
+            <p>Alaska&apos;s constitution has required sustainable fisheries since statehood in 1959. That&apos;s the law our Alaska suppliers fish under.</p>
           </div>
         </div>
       </section>
 
-      {/* Family */}
-      <section className="sec events">
+      <section className="sec story-people">
         <div className="shell">
-          <div className="sec-head">
-            <h2 className="h-display">A Moscrip still runs <em>the company</em></h2>
-            <div className="head-aside">Duke founded the company. His son John runs it now. The thread doesn&apos;t break.</div>
-          </div>
-          <div className="events-list">
+          <h2 className="h-display">Duke, John, and the man <em>running the kitchens</em></h2>
+          <ul className="people">
             {PEOPLE.map((p) => (
-              <div className="event" key={p.name}>
-                <div className="photo imgfill"><img src={p.photo} alt={p.name} style={{ objectPosition: p.pos }} /></div>
-                <div className="body">
-                  <span className="opt">{p.role}</span>
-                  <h3 className="h-display">{p.name}</h3>
-                  <p>{p.bio}</p>
-                </div>
-              </div>
+              <li key={p.name}>
+                <div className="photo"><Image src={p.photo} alt={p.name} fill sizes="(max-width: 700px) 100vw, 33vw" style={{ objectPosition: p.pos }} /></div>
+                <h3 className="h-display">{p.name}</h3>
+                <p className="role">{p.role}</p>
+                <p>{p.bio}</p>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
 
-      {/* Timeline */}
-      <section className="sec">
+      <section className="sec story-years">
         <div className="shell">
-          <div className="sec-head"><h2 className="h-display">Fifty years, <em>give or take</em></h2></div>
-          <div className="menus-list">
-            {TIMELINE.map(([year, title, body]) => (
-              <div key={year} style={{ display: 'grid', gridTemplateColumns: '90px 1fr', gap: 28, padding: '22px 0', borderBottom: '1px solid var(--line)', alignItems: 'baseline' }}>
-                <div style={{ fontFamily: 'var(--serif)', fontSize: 26, color: 'var(--brass-dark)' }}>{year}</div>
-                <div>
-                  <h3 className="h-display" style={{ fontSize: 22, marginBottom: 6 }}>{title}</h3>
-                  <p style={{ fontSize: 15, color: 'var(--ink-soft)', margin: 0 }}>{body}</p>
-                </div>
-              </div>
-            ))}
+          <div className="story-years-side">
+            <h2 className="h-display">Fifty years, <em>give or take</em></h2>
+            <figure>
+              <Image src="/images/duke-hero.jpg" alt="Duke Moscrip on a dock holding a large salmon, with fishing boats behind him" width={652} height={489} sizes="(max-width: 880px) 100vw, 380px" />
+              <figcaption>Duke on the dock.</figcaption>
+            </figure>
           </div>
+          <ol className="timeline">
+            {TIMELINE.map(([year, title, body]) => (
+              <li key={title}>
+                <span className="year">{year}</span>
+                <div>
+                  <h3>{title}</h3>
+                  <p>{body}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
 
-      {/* Foundation */}
-      <section className="reserve">
+      <section className="reserve story-foundation">
         <div className="shell">
           <div>
-            <p className="eyebrow" style={{ color: 'var(--brass)' }}>Dukes Damsel on a Train Foundation</p>
-            <h2 className="h-display">We&apos;ve served wild salmon for nearly fifty years, and we&apos;d like to <em>serve it for fifty more</em></h2>
-            <p className="lede" style={{ marginTop: 20, color: 'rgba(242,235,223,0.82)' }}>In 2025 we partnered with Damsel Cellars and the band Train to fund habitat restoration across the rivers our fish come home to.</p>
-            <a href="https://dukesseafood.com/blog/dukes-partners-with-damsel-cellars-and-train-to-launch-foundation-to-save-wild-salmon/" className="btn btn-primary btn-lg" style={{ marginTop: 28 }}>Read the story →</a>
+            <h2 className="h-display">We&apos;ve served wild salmon for {YEARS}, and we&apos;d like to <em>serve it for fifty more</em></h2>
+            <p className="lede">In 2022 we started the Duke&apos;s Damsel on a Train Foundation with Damsel Cellars and Pat Monahan of the band Train. It raises money for nonprofits that protect wild salmon, partly through two wines we pour, Up River Red and Up River White.</p>
+            <a href={FOUNDATION_URL} className="btn btn-cream btn-lg">Visit the foundation <Arrow /></a>
           </div>
-          <div className="photo imgfill" style={{ aspectRatio: '1/1' }}>
-            <img src="/images/foundation-logo.jpg" alt="Dukes Damsel on a Train Foundation" />
+          <div className="photo">
+            <Image src="/images/foundation-logo.jpg" alt="Duke's Damsel on a Train Foundation logo" fill sizes="(max-width: 960px) 100vw, 40vw" />
           </div>
         </div>
       </section>
-    </>
+    </div>
   );
 }

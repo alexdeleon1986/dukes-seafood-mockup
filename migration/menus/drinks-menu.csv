@@ -1,88 +1,94 @@
-section,item,description,price,gf,active,sort
-Duketails,3 John's Martini,"Citroen vodka, shaken and served 'up' with lemon twist",$17.90,,TRUE,10
-Duketails,Blood Orange Margarita,"Milagro Reposado tequila, Solerno Blood Orange liqueur, lime, orange, sour, red sugar, salted rim",$16.90,,TRUE,20
-Duketails,Blueberry Lemon Drop,"Blueberry vodka, lemon, Oregon blueberries, lemonade, sugared rim",$15.90,,TRUE,30
-Duketails,Cucumber Mojito,"Cucumber-infused vodka, mint, lime, homemade sour, soda, sugared rim",$15.40,,TRUE,40
-Duketails,Duke's Famous Bloody Bloody Mary,"Vodka infused with garlic, onions, peppercorns, bell peppers, lemons, limes, Demitri's seasoning, garnished with jumbo prawns",$15.90,,TRUE,50
-Duketails,Duke's Kentucky Manhattan,"Buffalo Trace bourbon stirred with Carpano Antica and Bigallet Amer, natural cherries, served 'up'",$17.90,,TRUE,60
-Duketails,Elijah Craig Old Fashioned,"Elijah Craig bourbon, Regan's orange bitters, oversized ice cube",$17.40,,TRUE,70
-Duketails,Grapefruit Nirvana,"Grapefruit vodka, agave nectar, muddled grapefruit, lemonade, half sugared rim",$15.90,,TRUE,80
-Duketails,Not for Long Island Iced Tea,"Vodka, rum, sweet tea vodka, lemons, lemonade, cola",$16.40,,TRUE,90
-Duketails,Oh Mai Tai!,"Rum, Cointreau, lime, pineapple, orange juice, Kraken Black Spiced Rum",$15.90,,TRUE,100
-Duketails,Paloma Margarita,"LALO Blanco tequila, sour, Grapefruit liqueur, grapefruit juice, salted rim",$16.40,,TRUE,110
-Duketails,Perfecto Cristalino Margarita,"Dobel Diamante Cristalino tequila, Cointreau, splash of homemade sour, major lime squeeze, salted rim, on the rocks",$16.40,,TRUE,120
-Duketails,Refreshing Gin Splash,"Kur Gin, Aperol, Elderflower liqueur, homemade sour, orange rosemary syrup",$15.90,,TRUE,130
-Duketails,Seattle's Epic Espresso Martini,"Do Epic Sh*t vodka, extra shaken with fresh cold brew, Browne Vanilla Bean Whiskey and Cantera Negra Cafe coffee liqueur",$16.90,,TRUE,140
-Duketails,Sunny Slope Nectarine Mule,"Nectarine vodka, fresh limes, basil, ginger beer",$15.90,,TRUE,150
-Duketails,The Duke & The King,"Hendrick's gin, Elderflower liqueur, homemade sour, fresh basil, served 'up'",$15.90,,TRUE,160
-Duketails,Tito's Texas Mule,"Tito's vodka, fresh limes, ginger beer",$15.40,,TRUE,170
-Duketails,Woodinville Whiskey Sour,"Woodinville bourbon, toasted Applewood staves, homemade sour, raw egg white",$16.90,,TRUE,180
-Draft Beer,Bale Breaker Top Cutter IPA,,,,TRUE,10
-Draft Beer,Black Raven Pilsner,,,,TRUE,20
-Draft Beer,Coors Light,,,,TRUE,30
-Draft Beer,Mac & Jack's African Amber,,,,TRUE,40
-Draft Beer,Manny's Pale Ale,,,,TRUE,50
-Bottled Beer,$2 Modelito's (7oz can),,,,TRUE,10
-Bottled Beer,Pacifico / Pacifico bucket (4),,,,TRUE,20
-Bottled Beer,Rainier (16oz can),,,,TRUE,30
-Gluten Free Beer,Ghostfish Brewing Co.,,,TRUE,TRUE,10
-Non-Alcoholic Beer,Athletic Brewing Co. (N/A),,,,TRUE,10
-Cider / Hard Seltzer,High Noon Peach,,,,TRUE,10
-Cider / Hard Seltzer,Incline Blackberry Cider,,,,TRUE,20
-Cider / Hard Seltzer,Topo Chico Straw/Guava,,,,TRUE,30
-Cider / Hard Seltzer,Yonder Cider,,,,TRUE,40
-Non-Alcoholic,Acqua Panna,,,,TRUE,10
-Non-Alcoholic,Caffe Ladro Organic Coffee,,,,TRUE,20
-Non-Alcoholic,Q Ginger Ale,,,,TRUE,30
-Non-Alcoholic,San Pellegrino,,,,TRUE,40
-Non-Alcoholic,Scotty's Local Fresh Lemonades,,,,TRUE,50
-Non-Alcoholic,Seattle Soda Co. Sodas,,,,TRUE,60
-Non-Alcoholic,Tazo Hot Tea,,,,TRUE,70
-NA Seltzers,Hiyo Social Seltzers,"Watermelon Lime, Blackberry Lemon, Passionfruit Tangerine",,,TRUE,10
-White Selection,"Albarino, Nortico",Portugal; Sustainably grown with fresh citrus notes and vibrant minerality,$14.90 / $18.90 / $52,,TRUE,10
-White Selection,"Chardonnay, House - Duke's Selection",Duke's house Chardonnay,$13.90 / $17.90 / $46,,TRUE,20
-White Selection,"Chardonnay, Mark Ryan 'Lu + Oly'",Alluring flavors with great texture and balance,$14.90 / $18.90 / $52,,TRUE,30
-White Selection,"Chardonnay, Sonoma-Cutrer","Russian River Ranches; tropical fruit, light vanilla oak finish",$16.90 / $20.90 / $62,,TRUE,40
-White Selection,"Dry Rose, Flowerhead by Mark Ryan","Full bodied and refreshing, with vibrant dry notes of strawberry and citrus",$14.90 / $18.90 / $52,,TRUE,50
-White Selection,"Pinot Gris, Nine Hats","Columbia Valley; medium bodied, vibrant fresh flavors, crisp finish",$14.90 / $18.90 / $52,,TRUE,60
-White Selection,"Pinot Gris/Sauvignon Blanc, Browne Family 'Gigi's Garden'","Columbia Valley; Crisp and refreshing, with a lively and lush minerality",$14.90 / $18.90 / $52,,TRUE,70
-White Selection,"Riesling, J Bookwalter Winery","Columbia Valley; Juicy entry with ripe fruit, rich mouthfeel, bright citrus finish",$13.90 / $17.90 / $46,,TRUE,80
-White Selection,"Sauvignon Blanc, Black Stallion",North Coast; bright fruit with a lingering finish,$15.90 / $19.90 / $56,,TRUE,90
-White Selection,"Sauvignon Blanc, Whitehaven","Marlborough, NZ; Full, fresh and juicy with vibrant acidity",$15.90 / $19.90 / $56,,TRUE,100
-White Selection,"Viognier, San Simeon",Paso Robles; Bright and luscious with floral aroma,$14.90 / $18.90 / $52,,TRUE,110
-Red Selection,"Cabernet Sauvignon, Black Stallion","Napa Valley; deep, dark fruit flavors, luscious finish",$16.90 / $21.90 / $62,,TRUE,10
-Red Selection,"Cabernet Sauvignon, Duke's 'Up River Red'","Candy Mountain; medium to full body, beautiful fruit, lingering finish",$14.90 / $18.90 / $52,,TRUE,20
-Red Selection,Grenache/Syrah/Mourvedre 'GSM' JM Cellars,Columbia Valley; versatile and fruit forward blend,$14.90 / $18.90 / $52,,TRUE,30
-Red Selection,"Merlot, Browne Family","Columbia Valley; floral and fruit aromas, estate fruit",$14.90 / $18.90 / $52,,TRUE,40
-Red Selection,"Petite Syrah, Stags' Leap Winery","Columbia Valley; power and intensity with finesse, long finish",$16.90 / $21.90 / $62,,TRUE,50
-Red Selection,"Pinot Noir, Benton-Lane","Willamette Valley, OR; medium bodied, vibrant, a killer food wine",$14.90 / $18.90 / $52,,TRUE,60
-Red Selection,"Pinot Noir, Calera Winery","Central Coast; soft velvety tannins, vibrant fruit and spice, long finish",$14.90 / $18.90 / $52,,TRUE,70
-Red Selection,"Red Blend, Darby Winery 'Purple Haze'",Columbia Valley; silky smooth with dense rich fruit,$14.90 / $18.90 / $52,,TRUE,80
-Bubbles,"Champagne, Moet & Chandon","Brut Imperial - Champagne, FR; bright fruitiness, elegant maturity",$22.90 / $118,,TRUE,10
-Bubbles,"Prosecco, LaMarca","Veneto, Italy; bright, crisp and refreshing",$14.40 / $48,,TRUE,20
-Bubbles,"Sparkling Rose, Lucien Albrecht Cremant d'Alsace Brut Rose","Alsace, FR; 100% Pinot Noir sparkling wine",$15.90 / $58,,TRUE,30
-Bubbles,"Sparkling, Treveri Brut","Yakima Valley; locally made, fresh, crisp and dry",$13.90 / $48,,TRUE,40
-Boutique WA Winery,Browne Family Cabernet Sauvignon,,$62,,TRUE,10
-Boutique WA Winery,Browne Family Dry Rose,,$52,,TRUE,20
-Boutique WA Winery,Darby 'Le Deuce' Viognier/Roussanne,,$52,,TRUE,30
-Boutique WA Winery,Darby Winery 'The Dark Side' Syrah,,$58,,TRUE,40
-Boutique WA Winery,Dossier Sauvignon Blanc,,$56,,TRUE,50
-Boutique WA Winery,Dossier Winery Red Blend,,$74,,TRUE,60
-Boutique WA Winery,Eight Bells 'David's Block' Red Blend,,$64,,TRUE,70
-Boutique WA Winery,Feather Cabernet Sauvignon,,$108,,TRUE,80
-Boutique WA Winery,Fidelitas Malbec,,$78,,TRUE,90
-Boutique WA Winery,J. Bookwalter 'Conflict' Red Blend,,$66,,TRUE,100
-Boutique WA Winery,JM Cellars Sauvignon Blanc,,$54,,TRUE,110
-Boutique WA Winery,Mark Ryan 'The Dissident' Red Blend,,$69,,TRUE,120
-Boutique WA Winery,Mark Ryan Viognier,,$62,,TRUE,130
-Boutique WA Winery,Novelty Hill Sangiovese,,$52,,TRUE,140
-Boutique WA Winery,Passing Time Chardonnay,,$64,,TRUE,150
-Boutique WA Winery,Passing Time Red Blend,,$86,,TRUE,160
-Boutique WA Winery,Sparkman Grenache,,$48,,TRUE,170
-Boutique WA Winery,Sparkman Lumiere Chardonnay,,$58,,TRUE,180
-Boutique WA Winery,Upchurch Estate Cabernet Sauvignon,,$94,,TRUE,190
-Boutique WA Winery,Woodward Canyon 'Artist Series' Cabernet Sauvignon,,$76,,TRUE,200
-California Beauty,Etude Pinot Noir,,$76,,TRUE,10
-California Beauty,Faust Cabernet Sauvignon,,,,TRUE,20
-California Beauty,Flowers Chardonnay,,,,TRUE,30
-California Beauty,Rombauer Sauvignon Blanc,,,,TRUE,40
+section,item,description,price,gf,active,sort,veg
+In House Infusions,Duke's Famous Bloody Bloody Mary,"New Amsterdam vodka infused with garlic and onions, black peppercorns, bell peppers, lemons and limes, mixed with Demitri's All-Natural Bloody Mary Seasoning, garnished with two jumbo prawns",$15.90,,TRUE,10,
+In House Infusions,Cucumber Mojito,"Three Olives vodka infused for 3 days with cucumber, muddled with fresh mint, limes and cucumber, with a splash of homemade sour and soda, sugared rim",$15.40,,TRUE,20,
+Lively Libations,Refreshing Gin Splash,"Local Kur Gin with Aperol, Giffard Elderflower liqueur, homemade sour and orange rosemary simple syrup, shaken and served on ice",$15.90,,TRUE,10,
+Lively Libations,Grapefruit Nirvana,"Deep Eddy Grapefruit vodka with all natural agave nectar, muddled fresh grapefruit, splash of fresh squeezed lemonade, ½ sugared rim",$15.90,,TRUE,20,
+Lively Libations,The Duke & The King,"Hendrick's Botanical gin with Giffard Wild Elderflower liqueur, homemade sour and fresh basil, vigorously shaken and served ""up""",$15.90,,TRUE,30,
+Lively Libations,Blueberry Lemon Drop,"Smirnoff Blueberry vodka, fresh lemon, Oregon ""Duke"" variety blueberries, lemonade, sugared rim",$15.90,,TRUE,40,
+Bourbon & Brown,Duke's Kentucky Manhattan,"Buffalo Trace aged bourbon stirred with Carpano Antica, Bigallet Amer with natural cherries, served ""up""",$17.90,,TRUE,10,
+Bourbon & Brown,Elijah Craig Old Fashioned,"Elijah Craig Single Barrel Selection, Regan's orange bitters, oversized ice cube",$17.40,,TRUE,20,
+Bourbon & Brown,Woodinville Whiskey Sour,"Woodinville Whiskey Co. bourbon barrel program selection with toasted Applewood staves, homemade sour. *Made with raw egg white",$16.90,,TRUE,30,
+Marvelous Margs,Perfecto Cristalino Margarita,"Dobel Diamante Cristalino tequila, Cointreau, splash of homemade sour, major lime squeeze, salted rim, served on the rocks",$16.40,,TRUE,10,
+Marvelous Margs,Blood Orange Margarita,"Milagro 100% Agave Reposado tequila, Solerno Blood Orange liqueur, fresh lime and orange, homemade sour, red sugar and salted rim, on the rocks",$16.90,,TRUE,20,
+Marvelous Margs,Paloma Margarita,"LALO 100% Agave Azul Blanco tequila with homemade sour and Giffard Grapefruit liqueur, splash of organic grapefruit juice, on the rocks, salted rim",$16.40,,TRUE,30,
+Must Have Mules,,Served with Cock 'n Bull Ginger Beer,,,TRUE,0,
+Must Have Mules,Tito's Texas Mule,Tito's Handmade vodka with fresh limes,$15.40,,TRUE,10,
+Must Have Mules,Sunny Slope Nectarine Mule,44° North Sunnyslope Nectarine vodka with fresh limes and a hint of basil,$15.90,,TRUE,20,
+Classic Cocktails,Not for Long Island Iced Tea,"Ketel One vodka, Diplomatico Rum Reserva Exclusiva and Deep Eddy Sweet Tea vodka, fresh lemons, splash of lemonade, cola",$16.40,,TRUE,10,
+Classic Cocktails,Oh Mai Tai!,"Frigate 8 year rum, Cointreau, fresh lime, pineapple and orange juice, float of The Kraken Black Spiced Rum",$15.90,,TRUE,20,
+Can't Miss Martinis,3 John's Martini,"Ketel One Citroen vodka, DukeWorthy™ pour, shaken and served ""up"" with a lemon twist",$17.90,,TRUE,10,
+Can't Miss Martinis,Seattle's Epic Espresso Martini,"Do Epic Sh*t vodka, extra shaken with fresh cold brew, Browne Vanilla Bean Whiskey and Cantera Negra Café coffee liqueur",$16.90,,TRUE,20,
+Draft Beer,,Additional rotators available,,,TRUE,0,
+Draft Beer,Manny's Pale Ale,,,,TRUE,10,
+Draft Beer,Mac & Jack's African Amber,,,,TRUE,20,
+Draft Beer,Black Raven Pilsner,,,,TRUE,30,
+Draft Beer,Bale Breaker Top Cutter IPA,,,,TRUE,40,
+Draft Beer,Coors Light,,,,TRUE,50,
+Bottles & Cans,Pacifico / Pacifico bucket (4),,,,TRUE,10,
+Bottles & Cans,Modelito (7oz bottle),,$2,,TRUE,20,
+Bottles & Cans,Rainier (16oz can),,$3,,TRUE,30,
+Bottles & Cans,Ghostfish Brewing Co.,Gluten free beer,,TRUE,TRUE,40,
+Bottles & Cans,Athletic Brewing Co. (N/A),,,,TRUE,50,
+Ciders & Hard Seltzers,Yonder Cider,,,TRUE,TRUE,10,
+Ciders & Hard Seltzers,Incline Blackberry Cider,,,TRUE,TRUE,20,
+Ciders & Hard Seltzers,High Noon Peach,,,TRUE,TRUE,30,
+Ciders & Hard Seltzers,Topo Chico Straw/Guava,,,TRUE,TRUE,40,
+Non-Alcoholic,Scotty's Local Fresh Lemonades,,,,TRUE,10,
+Non-Alcoholic,Q Ginger Ale,,,,TRUE,20,
+Non-Alcoholic,Seattle Soda Co. Sodas,,,,TRUE,30,
+Non-Alcoholic,San Pellegrino,,,,TRUE,40,
+Non-Alcoholic,Acqua Panna,,,,TRUE,50,
+Non-Alcoholic,Caffe Ladro Organic Coffee,,,,TRUE,60,
+Non-Alcoholic,Tazo Hot Tea,,,,TRUE,70,
+N/A Seltzers,Hiyo Social Seltzers,"Watermelon Lime, Blackberry Lemon, Passionfruit Tangerine",,,TRUE,10,
+White Selection,"Chardonnay, House (Duke's Selection)",,6oz $13.90 | 9oz $17.90 | Bottle $46,,TRUE,10,
+White Selection,"Chardonnay, Mark Ryan 'Lu + Oly'",Columbia Valley. Alluring flavors with great texture and balance,6oz $14.90 | 9oz $18.90 | Bottle $52,,TRUE,20,
+White Selection,"Chardonnay, Sonoma-Cutrer","Russian River Ranches. One of America's favorite wines, tropical fruit, light vanilla oak finish",6oz $16.90 | 9oz $20.90 | Bottle $62,,TRUE,30,
+White Selection,"Dry Rosé, Flowerhead by Mark Ryan","Columbia Valley. Full bodied and refreshing, with vibrant, dry notes of strawberry and citrus",6oz $14.90 | 9oz $18.90 | Bottle $52,,TRUE,40,
+White Selection,"Viognier, San Simeon",Paso Robles. Bright and luscious with floral aroma,6oz $14.90 | 9oz $18.90 | Bottle $52,,TRUE,50,
+White Selection,"Riesling, J. Bookwalter Winery","Columbia Valley. Juicy entry with ripe fruit flavors, a full rich mouthfeel, and a bright citrus finish",6oz $13.90 | 9oz $17.90 | Bottle $46,,TRUE,60,
+White Selection,"Pinot Gris, Nine Hats",Columbia Valley. Medium bodied with vibrant fresh flavors and a pleasantly crisp finish,6oz $14.90 | 9oz $18.90 | Bottle $52,,TRUE,70,
+White Selection,"Pinot Gris/Sauvignon Blanc, Browne Family ""Gigi's Garden""","Columbia Valley. Crisp and refreshing, with a lively and lush minerality",6oz $14.90 | 9oz $18.90 | Bottle $52,,TRUE,80,
+White Selection,"Albariño, Nortico",Portugal. Sustainably grown with fresh citrus notes and vibrant minerality,6oz $14.90 | 9oz $18.90 | Bottle $52,,TRUE,90,
+White Selection,"Sauvignon Blanc, Duke's 'Up River White'™","Horse Heaven Hills. Sourced from the famed McNary Vineyard, with crisp and vibrant flavors. $1 of every glass sold donated to PNW Wild Salmon recovery",6oz $14.90 | 9oz $18.90 | Bottle $52,,TRUE,100,
+White Selection,"Sauvignon Blanc, Black Stallion","North Coast. Hand-crafted from diverse California vineyards, bright fruit with a lingering finish",6oz $15.40 | 9oz $19.40 | Bottle $54,,TRUE,110,
+White Selection,"Sauvignon Blanc, Whitehaven","Marlborough, NZ. Full, fresh and juicy wine with vibrant acidity",6oz $15.90 | 9oz $19.90 | Bottle $56,,TRUE,120,
+Red Selection,"Cabernet Sauvignon, House Selection, Duke's 'Up River Red'™","Candy Mountain. This dynamic, medium to full body wine excites with beautiful fruit and a lingering finish. A wine project with Pat Monahan of Train and Damsel Cellars. $1 of every glass sold donated to PNW Wild Salmon recovery",6oz $14.90 | 9oz $18.90 | Bottle $52,,TRUE,10,
+Red Selection,"Cabernet Sauvignon, Black Stallion","Napa Valley. Estate fruit from the highly sought after Napa Valley with deep, dark fruit flavors, luscious finish",6oz $16.90 | 9oz $21.90 | Bottle $62,,TRUE,20,
+Red Selection,"Merlot, Browne Family","Columbia Valley. Exceptional balance with a beautiful mix of floral and fruit aromas, estate fruit",6oz $14.90 | 9oz $18.90 | Bottle $52,,TRUE,30,
+Red Selection,"Pinot Noir, Benton-Lane","Willamette Valley, OR. An Oregon favorite, medium bodied and vibrant and a killer food wine!",6oz $14.90 | 9oz $18.90 | Bottle $52,,TRUE,40,
+Red Selection,"Pinot Noir, Calera Winery","Central Coast. Enticing aromatics, soft, velvety tannins and vibrant fruit and spice, with a long, lush finish",6oz $14.90 | 9oz $18.90 | Bottle $52,,TRUE,50,
+Red Selection,"Grenache/Syrah/Mourvèdre 'GSM', JM Cellars","Columbia Valley. Crowd-pleasing, versatile and fruit forward blend from WA wine pioneer team, John & Peggy Bigelow",6oz $14.90 | 9oz $18.90 | Bottle $52,,TRUE,60,
+Red Selection,"Red Blend, Darby Winery ""Purple Haze""",Columbia Valley. Silky smooth and seductive with dense and rich fruit,6oz $14.90 | 9oz $18.90 | Bottle $52,,TRUE,70,
+Red Selection,"Petite Syrah, Stags' Leap Winery","Napa Valley. Intriguing power and intensity with finesse and complexity, lengthy mouthwatering finish",6oz $16.90 | 9oz $21.90 | Bottle $62,,TRUE,80,
+Bubbles,,Try the N/A Mionetto Prosecco option (200ml),,,TRUE,0,
+Bubbles,"Prosecco, LaMarca","Veneto region, Italy. Bright, crisp and refreshing with well-balanced acidity and a lively mouthfeel",Split (187ml) $14.40 | Bottle $48,,TRUE,10,
+Bubbles,"Sparkling, Treveri Brut","Yakima Valley. Locally sourced and made in the Yakima Valley, fresh, crisp and dry",Flute $13.90 | Bottle $48,,TRUE,20,
+Bubbles,"Sparkling Rosé, Lucien Albrecht Crémant d'Alsace Brut Rosé","Alsace, France. 100% Pinot Noir sparkling wine. Salmon pink color, dry, creamy, and lively on the palate!",Flute $15.90 | Bottle $58,,TRUE,30,
+Bubbles,"Champagne, Moët & Chandon Brut Imperial","Champagne, France. Bright fruitiness with a seductive palate and elegant maturity",Split (187ml) $22.90 | Bottle $118,,TRUE,40,
+Small Batch Boutique Wineries of WA,,By the bottle,,,TRUE,0,
+Small Batch Boutique Wineries of WA,Browne Family Dry Rosé,,$52,,TRUE,10,
+Small Batch Boutique Wineries of WA,JM Cellars Sauvignon Blanc,,$54,,TRUE,20,
+Small Batch Boutique Wineries of WA,Dossier Sauvignon Blanc,,$56,,TRUE,30,
+Small Batch Boutique Wineries of WA,"Darby ""Le Deuce"" Viognier/Roussanne",,$52,,TRUE,40,
+Small Batch Boutique Wineries of WA,Mark Ryan Viognier,,$62,,TRUE,50,
+Small Batch Boutique Wineries of WA,Sparkman Chardonnay,,$58,,TRUE,60,
+Small Batch Boutique Wineries of WA,Passing Time Chardonnay,,$64,,TRUE,70,
+Small Batch Boutique Wineries of WA,"Darby Winery ""The Dark Side"" Syrah",,$58,,TRUE,80,
+Small Batch Boutique Wineries of WA,"Eight Bells ""David's Block"" Red Blend",,$64,,TRUE,90,
+Small Batch Boutique Wineries of WA,"Mark Ryan ""The Dissident"" Red Blend",,$69,,TRUE,100,
+Small Batch Boutique Wineries of WA,"J. Bookwalter ""Conflict"" Red Blend",,$66,,TRUE,110,
+Small Batch Boutique Wineries of WA,Upchurch Estate Cabernet Sauvignon,,$94,,TRUE,120,
+Small Batch Boutique Wineries of WA,"Woodward Canyon ""Artist Series"" Cabernet Sauvignon",,$76,,TRUE,130,
+Small Batch Boutique Wineries of WA,Feather Cabernet Sauvignon,,$108,,TRUE,140,
+Small Batch Boutique Wineries of WA,Sparkman Grenache,,$48,,TRUE,150,
+Small Batch Boutique Wineries of WA,Novelty Hill Sangiovese,,$52,,TRUE,160,
+Small Batch Boutique Wineries of WA,Dossier Winery Red Blend,,$74,,TRUE,170,
+Small Batch Boutique Wineries of WA,Fidelitas Malbec,,$78,,TRUE,180,
+Small Batch Boutique Wineries of WA,Passing Time Red Blend,,$86,,TRUE,190,
+Small Batch Boutique Wineries of WA,Browne Family Cabernet Sauvignon,,$62,,FALSE,200,
+California Beauties,,By the bottle,,,TRUE,0,
+California Beauties,Rombauer Sauvignon Blanc,,$56,,TRUE,10,
+California Beauties,Flowers Chardonnay,,$62,,TRUE,20,
+California Beauties,Etude Pinot Noir,,$76,,TRUE,30,
+California Beauties,Faust Cabernet Sauvignon,,$84,,TRUE,40,

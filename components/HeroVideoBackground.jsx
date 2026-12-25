@@ -1,87 +1,74 @@
 'use client';
-import { useState, useRef, useEffect } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import Image from 'next/image';
 
 /**
- * Hero background, facade pattern. Renders a still poster immediately and injects
- * the Vimeo iframe only after the page is idle/interactive — so the heavy
- * third-party embed never blocks the initial paint (LCP).
+ * Homepage hero background. The photo paints first. On wider screens the Vimeo
+ * loop is added once the page is idle, and it only becomes visible after Vimeo's
+ * player answers. If Vimeo is blocked or down, the photo simply stays.
  *
- * On mobile (<=768px) or with prefers-reduced-motion, the iframe is never loaded;
- * the poster is the hero. This matches the old CSS that hid the embed on mobile
- * and saves phones the Vimeo payload entirely.
+ * Phones, small tablets and anyone who prefers reduced motion never load it.
  *
- * The iframe keeps id="hero-vimeo" so the existing HeroVideoControls can reach it.
- * When the iframe finishes loading we dispatch a 'hero-video-ready' window event
- * so the control can enable itself; until then the control stays disabled and
- * can't become a dead button.
+ * The iframe keeps id="hero-vimeo" so HeroVideoControls can reach it, and a
+ * 'hero-video-ready' window event tells that button there's a video to pause.
  */
-
-const VIMEO_SRC =
-  'https://player.vimeo.com/video/1073729759?background=1&autoplay=1&loop=1&muted=1&autopause=0';
-const POSTER = '/images/tacoma-pilings.jpg';
-const MOBILE_QUERY = '(max-width: 768px)';
+const VIMEO = 'https://player.vimeo.com';
+const SRC = `${VIMEO}/video/1073729759?background=1&autoplay=1&loop=1&muted=1&autopause=0`;
 
 export default function HeroVideoBackground() {
-  const [showIframe, setShowIframe] = useState(false);
-  const [loaded, setLoaded] = useState(false);
-  const injectedRef = useRef(false);
+  const [inject, setInject] = useState(false);
+  const [playing, setPlaying] = useState(false);
+  const frame = useRef(null);
 
   useEffect(() => {
-    if (typeof window === 'undefined') return;
-    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const isMobile = window.matchMedia(MOBILE_QUERY).matches;
-    if (prefersReduced || isMobile) return;
-
-    const inject = () => {
-      if (injectedRef.current) return;
-      injectedRef.current = true;
-      setShowIframe(true);
-    };
-
-    const ric = window.requestIdleCallback;
-    let idleId, timerId;
-    if (typeof ric === 'function') {
-      idleId = ric(inject, { timeout: 2500 });
-    } else {
-      timerId = window.setTimeout(inject, 1200);
+    const still = '(prefers-reduced-motion: reduce), (max-width: 768px)';
+    if (window.matchMedia(still).matches) return undefined;
+    if (typeof window.requestIdleCallback === 'function') {
+      const idle = window.requestIdleCallback(() => setInject(true), { timeout: 2500 });
+      return () => window.cancelIdleCallback(idle);
     }
-    const safety = window.setTimeout(inject, 3000);
-
-    return () => {
-      if (idleId && window.cancelIdleCallback) window.cancelIdleCallback(idleId);
-      if (timerId) window.clearTimeout(timerId);
-      window.clearTimeout(safety);
-    };
+    const timer = window.setTimeout(() => setInject(true), 1200);
+    return () => window.clearTimeout(timer);
   }, []);
 
-  function handleLoad() {
-    setLoaded(true);
-    if (typeof window !== 'undefined') {
+  useEffect(() => {
+    if (!inject) return undefined;
+    const onMessage = (e) => {
+      if (e.origin !== VIMEO || e.source !== frame.current?.contentWindow) return;
+      setPlaying(true);
       window.dispatchEvent(new CustomEvent('hero-video-ready'));
-    }
-  }
+      window.removeEventListener('message', onMessage);
+    };
+    window.addEventListener('message', onMessage);
+    return () => window.removeEventListener('message', onMessage);
+  }, [inject]);
 
   return (
-    <>
-      <div
+    <div className="hv-media">
+      <Image
         className="hero-video-poster"
-        aria-hidden="true"
-        style={{ backgroundImage: `url(${POSTER})` }}
+        src="/images/tacoma-pilings.jpg"
+        alt=""
+        fill
+        sizes="100vw"
+        preload
+        fetchPriority="high"
       />
-      {showIframe && (
-        <div className={`hero-video-embed${loaded ? ' is-loaded' : ''}`} aria-hidden="true">
+      {inject && (
+        <div className={`hero-video-embed${playing ? ' is-playing' : ''}`} aria-hidden="true">
           <iframe
             id="hero-vimeo"
-            src={VIMEO_SRC}
-            frameBorder="0"
-            allow="autoplay; fullscreen"
-            allowFullScreen
-            title="Duke's hero"
-            onLoad={handleLoad}
+            ref={frame}
+            src={SRC}
+            allow="autoplay"
+            title="Background video of Duke's"
+            tabIndex={-1}
+            // The player answers a ping even if its own "ready" came first.
+            onLoad={() => frame.current?.contentWindow?.postMessage(JSON.stringify({ method: 'ping' }), VIMEO)}
           />
         </div>
       )}
       <div className="scrim"></div>
-    </>
+    </div>
   );
 }

@@ -1,57 +1,65 @@
 'use client';
-import { useState } from 'react';
-
-// Honest until wired: NEXT_PUBLIC_FORMS_ENABLED=true flips this on once the GF
-// bridge has credentials. No fake "welcome aboard" without a real subscribe.
-const FORMS_ENABLED = process.env.NEXT_PUBLIC_FORMS_ENABLED === 'true';
-const isEmail = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+import { useId, useRef, useState } from 'react';
+import { FORMS_ENABLED, isEmail, submitForm } from '@/lib/forms';
+import { Arrow } from '@/components/icons';
 
 export default function NewsletterForm() {
+  const id = useId();
+  const input = useRef(null);
   const [email, setEmail] = useState('');
-  const [state, setState] = useState('idle'); // idle | submitting | done | error
+  const [state, setState] = useState('idle'); // idle | sending | done
+  const [error, setError] = useState('');
+
+  // Nothing to type into until sign-up works: the button goes to the sign-up page.
+  if (!FORMS_ENABLED) {
+    return (
+      <div className="newsletter-cta">
+        <a href="/vip-club-sign-up/" className="btn btn-cream btn-lg">Join the email club <Arrow /></a>
+        <p className="newsletter-fineprint">One email a couple times a month. Unsubscribe anytime.</p>
+      </div>
+    );
+  }
 
   async function handleSubmit(e) {
     e.preventDefault();
-    if (!isEmail(email)) { setState('error'); return; }
-    // Preview mode: validate and confirm without POSTing to a route that isn't live.
-    if (!FORMS_ENABLED) { setState('done'); return; }
-    setState('submitting');
-    try {
-      const res = await fetch('/api/vip-signup', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ first: 'Newsletter', email }),
-      });
-      const data = await res.json().catch(() => ({}));
-      setState(res.ok && data.ok ? 'done' : 'error');
-    } catch {
-      setState('error');
+    setError('');
+    if (!isEmail(email)) {
+      setError('Enter an email address like name@example.com.');
+      input.current?.focus();
+      return;
     }
+    setState('sending');
+    const ok = await submitForm('/api/vip-signup/', { first: 'Newsletter', email }).catch(() => false);
+    setState(ok ? 'done' : 'idle');
+    if (!ok) setError('That didn\u2019t go through on our end. Please try again in a moment.');
+  }
+
+  if (state === 'done') {
+    return <p className="newsletter-done" role="status">You&apos;re in. Watch your inbox for the 2-for-1 offer.</p>;
   }
 
   return (
-    <form className="newsletter-form" onSubmit={handleSubmit}>
-      <input
-        type="email"
-        placeholder="your@email.com"
-        value={email}
-        onChange={(e) => setEmail(e.target.value)}
-        required
-        aria-label="Email address"
-      />
-      <button type="submit" disabled={state === 'submitting' || state === 'done'}>
-        {state === 'done' ? 'Welcome aboard ✓' : state === 'submitting' ? 'Joining…' : 'Join'}
-      </button>
-      {!FORMS_ENABLED && state !== 'done' && (
-        <span className="newsletter-note" style={{ display: 'block', marginTop: 8, fontSize: 12, color: 'var(--ink-soft)' }}>
-          Preview only. This form isn't collecting entries yet.
-        </span>
-      )}
-      {state === 'error' && (
-        <span className="newsletter-err" role="alert" style={{ display: 'block', marginTop: 8, fontSize: 13, color: 'var(--brass-dark)' }}>
-          Please enter a valid email, or try again shortly.
-        </span>
-      )}
+    <form className="newsletter-form" onSubmit={handleSubmit} noValidate>
+      <label htmlFor={`${id}-email`}>Email address</label>
+      <div className="newsletter-row">
+        <input
+          id={`${id}-email`}
+          ref={input}
+          type="email"
+          name="email"
+          autoComplete="email"
+          inputMode="email"
+          placeholder="name@example.com"
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+          aria-invalid={error ? true : undefined}
+          aria-describedby={`${id}-note`}
+        />
+        <button type="submit" className="btn btn-cream" disabled={state === 'sending'}>{state === 'sending' ? 'Joining' : 'Join'}</button>
+      </div>
+      <p id={`${id}-note`} className={error ? 'newsletter-error' : 'newsletter-fineprint'} role={error ? 'alert' : undefined}>
+        {error || 'One email a couple times a month. Unsubscribe anytime.'}
+      </p>
     </form>
   );
 }
