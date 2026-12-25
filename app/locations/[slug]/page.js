@@ -42,6 +42,7 @@ function restaurantLd(loc) {
     '@context': 'https://schema.org',
     '@type': 'Restaurant',
     name: loc.schemaName || `Duke's Seafood ${loc.name}`,
+    parentOrganization: { '@id': 'https://dukesseafood.com/#organization' },
     servesCuisine: 'Seafood',
     priceRange: '$$',
     image: `https://dukesseafood.com${loc.photo}`,
@@ -61,7 +62,7 @@ function restaurantLd(loc) {
       open(['Friday', 'Saturday'], loc.weekendClose),
     ],
     acceptsReservations: `https://www.opentable.com/r/${loc.otSlug}`,
-    hasMenu: 'https://dukesseafood.com/menus/',
+    hasMenu: 'https://dukesseafood.com/menus/lunch-dinner-menu/',
     sameAs: [`https://www.opentable.com/r/${loc.otSlug}`],
     // GBP returned no coordinates for South Lake Union, so geo is left out there.
     ...(nap.geo ? { geo: { '@type': 'GeoCoordinates', latitude: nap.geo.lat, longitude: nap.geo.lng } } : {}),

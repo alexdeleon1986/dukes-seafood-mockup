@@ -126,8 +126,8 @@ form in a `<dialog>`, preselected on a restaurant's own page) · `LocationFacts`
 - `trailingSlash: true` in `next.config.mjs` matches every indexed WordPress URL
   so cutover URLs don't each eat a 308 hop.
 - Per-location `Restaurant` JSON-LD uses the GBP-verified NAP, geo, hours,
-  `acceptsReservations` (OpenTable), `hasMenu`, `sameAs`. Root layout emits the
-  organization + `WebSite` schema.
+  `acceptsReservations` (OpenTable), `hasMenu` and `sameAs`, and points to the
+  sitewide `Organization` as its parent. Root layout emits that and `WebSite`.
 - **Blog/recipes rewrites** to `wp.dukesseafood.com` are scaffolded in
   `next.config.mjs`, commented out. Do not enable before the subdomain exists and
   SSL is confirmed, or `/blog` and `/recipes` 502. Pending a JM/JT decision

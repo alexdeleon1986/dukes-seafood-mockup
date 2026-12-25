@@ -58,15 +58,13 @@ export default async function RootLayout({ children }) {
   const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
   const orgLd = {
     '@context': 'https://schema.org',
-    '@type': 'Restaurant',
+    '@type': 'Organization',
     '@id': 'https://dukesseafood.com/#organization',
     name: "Duke's Seafood",
     url: 'https://dukesseafood.com',
     logo: 'https://dukesseafood.com/images/dukes-logo.png',
     image: 'https://dukesseafood.com/images/dukes-sign.jpg',
     description: "Family-owned Pacific Northwest seafood restaurants since 1977. Sustainable wild seafood, grass-fed burgers, and award-winning chowder across six Western Washington locations.",
-    servesCuisine: 'Seafood',
-    priceRange: '$$',
     foundingDate: '1977',
     sameAs: [
       'https://www.instagram.com/dukesseafood/',

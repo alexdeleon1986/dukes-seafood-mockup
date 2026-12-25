@@ -270,7 +270,7 @@ p.lede {
 
 /* Line above the header: promo and holiday hours, from the sheet */
 .notices { background: var(--blue); color: #fff; --focus: #fff; }
-.notices p { margin: 0; padding: 9px var(--gutter); text-align: center; font-size: 15px; line-height: 1.4; }
+.notices p { margin: 0; padding: 9px var(--gutter); text-align: center; text-wrap: balance; font-size: 15px; line-height: 1.4; }
 .notices p + p { border-top: 1px solid rgba(255, 255, 255, .3); }
 .notices a { color: inherit; font-weight: 500; text-underline-offset: 3px; white-space: nowrap; }
 
