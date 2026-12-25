@@ -37,6 +37,12 @@ export async function generateMetadata({ params }) {
   };
 }
 
+// Menu prices print without a dollar sign, except happy hour discounts:
+// "3 OFF" on its own doesn't say three of what.
+function displayPrice(price) {
+  return /\boff\b/i.test(price) ? price.trim() : price.replace(/\$\s*/g, '');
+}
+
 // JSON-LD so menu updates also refresh the structured data Google and AI
 // assistants read. Built from the same sheet data that renders the page.
 function menuSchema(menu) {
@@ -122,7 +128,7 @@ export default async function MenuPage({ params }) {
                       </span>
                     )}
                   </span>
-                  {it.price && <span className="menu-item-price">{it.price.replace(/\$\s*/g, '')}</span>}
+                  {it.price && <span className="menu-item-price">{displayPrice(it.price)}</span>}
                   {it.desc && <p className="menu-item-desc">{it.desc}</p>}
                 </div>
               ))}
