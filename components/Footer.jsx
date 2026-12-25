@@ -8,7 +8,7 @@ export default async function Footer() {
   const menuHub = await getMenuHub();
   return (
     <footer className="footer">
-      <div className="check-band" aria-hidden="true" />
+      <div className="check-band check-arc" aria-hidden="true" />
       <div className="shell">
         <div className="footer-grid">
           <div className="footer-brand">

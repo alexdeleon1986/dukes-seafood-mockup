@@ -42,8 +42,8 @@
   --max: 1240px;
   --gutter: clamp(20px, 4vw, 56px);
   --sec-y: clamp(56px, 7vw, 104px);
-  --round: clamp(26px, 3.4vw, 48px);
-  --sec-end: calc(var(--sec-y) + var(--round));
+  --arc: clamp(20px, 3.4vw, 54px);
+  --sec-end: calc(var(--sec-y) + var(--arc) * .6);
   --nav-h: 84px;
 }
 @media (max-width: 999px) { :root { --nav-h: 64px; } }
@@ -198,16 +198,28 @@ p.lede {
 }
 @media (max-width: 360px) { .btn { white-space: normal; } }
 
-/* Full-width sections stack like sheets. Each has a flat color of its own and
-   rounded top corners, and covers the last --round of the one before it, so every
-   section ends with --sec-end. Cream and tan take turns: neighbors never match, and
-   no line is needed between them. Navy bands bring their own color. One that would
-   touch another --ink band uses --ink-2. */
-.stack > section + section, .footer {
-  position: relative;
-  margin-top: calc(var(--round) * -1);
-  border-radius: var(--round) var(--round) 0 0;
+/* Full-width sections meet on one long, shallow arc. It's drawn in the lower
+   section's own color and rises --arc into the end of the one above, which is why
+   every section ends with --sec-end. Cream and tan take turns, so neighbors never
+   match and no line is needed between them. Navy bands bring their own color. One
+   that would touch another --ink band uses --ink-2. */
+.stack > section + section { position: relative; }
+.stack > section + section::before, .check-arc::before, .check-arc::after, .hv-content::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(100% - 1px);
+  height: var(--arc);
+  background: inherit;
+  clip-path: ellipse(56% 100% at 50% 100%);
 }
+/* On the footer and the guarantee, the blue check bends with the curve: a checked
+   arc, then a navy one three rows lower. The pattern starts at the top of the arc. */
+.check-arc { position: relative; background-position: 50% calc(1px - var(--arc)); }
+.check-arc::before { background-position: 50% 0; }
+.check-arc::after { bottom: -1px; background: var(--ink); }
+
 :where(.stack > section + section) { background: var(--cream); }
 :where(.stack > section:nth-of-type(even)) { background: var(--cream-2); }
 @media (forced-colors: active) {
@@ -236,7 +248,7 @@ p.lede {
 .hero .lede { margin-top: 20px; }
 .hero .hero-ctas { margin-top: 28px; }
 .hero .photo { aspect-ratio: 1 / 1; }
-.hero-text { padding-bottom: calc(clamp(36px, 5vw, 64px) + var(--round)); }
+.hero-text { padding-bottom: calc(clamp(36px, 5vw, 64px) + var(--arc) * .6); }
 @media (max-width: 880px) {
   .hero { padding-top: 28px; }
   .hero .shell { grid-template-columns: 1fr; }
@@ -398,7 +410,7 @@ p.lede {
 
 /* ---------- 5 Footer ---------- */
 
-.footer { overflow: hidden; background: var(--ink); color: var(--cream); --focus: var(--cream); }
+.footer { background: var(--ink); color: var(--cream); --focus: var(--cream); }
 .footer-grid {
   display: grid;
   grid-template-columns: 1.5fr 1.7fr 1fr 1fr;
@@ -530,7 +542,7 @@ p.lede {
 /* ---------- 7 Pages ---------- */
 
 /* Homepage */
-.hero-video { padding-bottom: var(--round); background: var(--ink); color: var(--cream); --focus: var(--cream); }
+.hero-video { padding-bottom: var(--arc); background: var(--ink); color: var(--cream); --focus: var(--cream); }
 .hv-stage { position: relative; display: grid; min-height: clamp(500px, 76vh, 780px); overflow: hidden; background: #0a141d; }
 .hv-media { position: absolute; inset: 0; overflow: hidden; }
 /* Zoomed toward the deck so the sign on the building isn't behind the headline. */
@@ -595,13 +607,14 @@ p.lede {
   .hv-awards li + li { border-top: 1px solid var(--line-dark); }
   .hv-awards b { font-size: 18px; }
 }
+@media (min-width: 769px) { .hv-content::before { content: none; } }
 /* Phones and small tablets never load the video, so the photo sits clear above the words. */
 @media (max-width: 768px) {
   .hv-stage { display: block; min-height: 0; background: var(--ink); }
   .hv-media { position: relative; aspect-ratio: 16 / 10; }
   .hero-video-poster { transform: none; }
   .hv-stage .scrim { display: none; }
-  .hv-content { margin-top: calc(var(--round) * -1); padding-top: 26px; padding-bottom: 30px; border-radius: var(--round) var(--round) 0 0; background: var(--ink); }
+  .hv-content { padding-top: 26px; padding-bottom: 30px; background: var(--ink); }
   .hv-content h1.h-display { font-size: clamp(36px, 10.6vw, 52px); }
   .hv-content .lede { margin: 16px 0 22px; }
 }
@@ -854,7 +867,8 @@ p.lede {
 .page-story figure { margin: 0; }
 .page-story figure img { display: block; width: 100%; height: auto; }
 .page-story figcaption { margin-top: 8px; font-size: 15px; line-height: 1.4; color: var(--ink-soft); }
-.story-quote { overflow: hidden; background: var(--ink); color: var(--cream); text-align: center; }
+.story-quote { background: var(--ink); color: var(--cream); text-align: center; }
+.stack > .story-quote::before { content: none; }
 .story-quote .shell { padding-top: var(--sec-y); padding-bottom: var(--sec-end); }
 .story-quote blockquote { margin: 0; }
 .story-quote p { max-width: 24ch; margin: 0 auto; font-family: var(--serif); font-size: clamp(28px, 3.8vw, 46px); font-style: italic; line-height: 1.2; text-wrap: balance; }

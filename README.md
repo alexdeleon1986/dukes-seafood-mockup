@@ -38,8 +38,8 @@ the static copy in `lib/menus.js`, and the VIP form endpoints return 503.
 - Awards need a source and a year (`lib/awards.js`). Gluten free marks appear only
   where Duke's marks GF.
 - No dollar signs on any menu, discounts included. `lib/price.js` removes them.
-- Full-width sections sit in a wrapper with the `stack` class. It rounds each
-  section's top corners and alternates cream and tan by itself, so don't add lines or
+- Full-width sections sit in a wrapper with the `stack` class. It draws the shallow
+  arc where they meet and alternates cream and tan by itself, so don't add lines or
   tints between sections, and end each one with `var(--sec-end)`.
 - No fake success states. A form that can't send says so.
 - The blue check band and the blue itself are interim until JM signs off.

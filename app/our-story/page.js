@@ -69,7 +69,7 @@ export default function OurStory() {
       </section>
 
       <section className="story-quote">
-        <div className="check-band" aria-hidden="true" />
+        <div className="check-band check-arc" aria-hidden="true" />
         <div className="shell">
           <blockquote>
             <p>{GUARANTEE.quote}</p>
