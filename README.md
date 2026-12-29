@@ -114,6 +114,16 @@ form in a `<dialog>`, preselected on a restaurant's own page) · `LocationFacts`
 `MenuJump` · `HeroVideoBackground` + `HeroVideoControls` · `NewsletterForm` ·
 `VipSignupForm` · `VipCheckinForm` · `icons` (Heroicons, one weight).
 
+## Security
+
+- `next.config.mjs` sends the security headers on every response.
+- `lib/formGuard.js` checks each form post: same site only, 12 per 10 minutes per
+  address, 2 KB at most, and an empty hidden field (`components/Honeypot.jsx`). The
+  count is kept per server instance, so add a rate limit rule for `/api/` in the
+  Vercel firewall before setting `NEXT_PUBLIC_FORMS_ENABLED`.
+- The site has no logins, accounts or database. Protect the Vercel, GitHub, Google
+  and DNS accounts instead.
+
 ## Environment variables (Vercel)
 
 | Var | Used by | Notes |

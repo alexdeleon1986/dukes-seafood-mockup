@@ -5,7 +5,15 @@
 //   GF_CONSUMER_KEY / GF_CONSUMER_SECRET  (GF Settings -> REST API)
 // Field-ID mapping (input_N) must match the live form — pull from the GF admin.
 
+import { FORM_LOCATIONS, isEmail } from '@/lib/forms';
+import { guardForm, text } from '@/lib/formGuard';
+
+const LOCATIONS = FORM_LOCATIONS.map(([, value]) => value);
+
 export async function POST(request) {
+  const { body, response } = await guardForm(request);
+  if (response) return response;
+
   const base = process.env.GF_API_BASE;
   const formId = process.env.GF_CHECKIN_FORM_ID;
   const key = process.env.GF_CONSUMER_KEY;
@@ -15,15 +23,9 @@ export async function POST(request) {
     return Response.json({ ok: false, error: 'forms_not_configured' }, { status: 503 });
   }
 
-  let body;
-  try {
-    body = await request.json();
-  } catch {
-    return Response.json({ ok: false, error: 'bad_request' }, { status: 400 });
-  }
-
-  const { email, loc } = body || {};
-  if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !loc) {
+  const email = text(body.email, 254);
+  const loc = text(body.loc, 40);
+  if (!email || !isEmail(email) || !LOCATIONS.includes(loc)) {
     return Response.json({ ok: false, error: 'invalid_input' }, { status: 422 });
   }
 

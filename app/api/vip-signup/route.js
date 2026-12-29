@@ -6,7 +6,16 @@
 //   GF_CONSUMER_KEY / GF_CONSUMER_SECRET  (GF Settings -> REST API)
 // Field-ID mapping (input_N) must match the live form — pull from the GF admin.
 
+import { FORM_LOCATIONS, isEmail } from '@/lib/forms';
+import { guardForm, text } from '@/lib/formGuard';
+
+const LOCATIONS = FORM_LOCATIONS.map(([, value]) => value);
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
 export async function POST(request) {
+  const { body, response } = await guardForm(request);
+  if (response) return response;
+
   const base = process.env.GF_API_BASE;
   const formId = process.env.GF_VIP_FORM_ID;
   const key = process.env.GF_CONSUMER_KEY;
@@ -19,15 +28,16 @@ export async function POST(request) {
     );
   }
 
-  let body;
-  try {
-    body = await request.json();
-  } catch {
-    return Response.json({ ok: false, error: 'bad_request' }, { status: 400 });
-  }
-
-  const { first, email, month, day, loc } = body || {};
-  if (!first || !email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+  const first = text(body.first, 60);
+  const email = text(body.email, 254);
+  const month = text(body.month, 9);
+  const day = text(body.day, 2);
+  const loc = text(body.loc, 40);
+  const optionalOk =
+    (month === '' || MONTHS.includes(month)) &&
+    (day === '' || /^([1-9]|[12]\d|3[01])$/.test(day)) &&
+    (loc === '' || LOCATIONS.includes(loc));
+  if (!first || !email || !isEmail(email) || !optionalOk) {
     return Response.json({ ok: false, error: 'invalid_input' }, { status: 422 });
   }
 

@@ -3,11 +3,12 @@ import { useId, useRef, useState } from 'react';
 import { FORMS_ENABLED, FORM_LOCATIONS, isEmail, submitForm } from '@/lib/forms';
 import { WP } from '@/lib/site';
 import { Arrow } from '@/components/icons';
+import Honeypot from '@/components/Honeypot';
 
 export default function VipCheckinForm() {
   const id = useId();
   const form = useRef(null);
-  const [f, setF] = useState({ email: '', loc: '' });
+  const [f, setF] = useState({ email: '', loc: '', hp: '' });
   const [errors, setErrors] = useState({});
   const [state, setState] = useState('idle'); // idle | sending | done
   const [failed, setFailed] = useState(false);
@@ -72,6 +73,7 @@ export default function VipCheckinForm() {
         </select>
         {error('loc')}
       </div>
+      <Honeypot value={f.hp} onChange={set('hp')} />
       {failed && <p className="field-error" role="alert">That didn&apos;t go through on our end. Please try again in a moment.</p>}
       <button type="submit" className="btn btn-primary btn-lg" disabled={state === 'sending'}>{state === 'sending' ? 'Checking in' : 'Check in'}</button>
     </form>

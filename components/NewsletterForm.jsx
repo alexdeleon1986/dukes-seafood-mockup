@@ -2,11 +2,13 @@
 import { useId, useRef, useState } from 'react';
 import { FORMS_ENABLED, isEmail, submitForm } from '@/lib/forms';
 import { Arrow } from '@/components/icons';
+import Honeypot from '@/components/Honeypot';
 
 export default function NewsletterForm() {
   const id = useId();
   const input = useRef(null);
   const [email, setEmail] = useState('');
+  const [hp, setHp] = useState('');
   const [state, setState] = useState('idle'); // idle | sending | done
   const [error, setError] = useState('');
 
@@ -29,7 +31,7 @@ export default function NewsletterForm() {
       return;
     }
     setState('sending');
-    const ok = await submitForm('/api/vip-signup/', { first: 'Newsletter', email }).catch(() => false);
+    const ok = await submitForm('/api/vip-signup/', { first: 'Newsletter', email, hp }).catch(() => false);
     setState(ok ? 'done' : 'idle');
     if (!ok) setError('That didn\u2019t go through on our end. Please try again in a moment.');
   }
@@ -57,6 +59,7 @@ export default function NewsletterForm() {
         />
         <button type="submit" className="btn btn-cream" disabled={state === 'sending'}>{state === 'sending' ? 'Joining' : 'Join'}</button>
       </div>
+      <Honeypot value={hp} onChange={(e) => setHp(e.target.value)} />
       <p id={`${id}-note`} className={error ? 'newsletter-error' : 'newsletter-fineprint'} role={error ? 'alert' : undefined}>
         {error || 'One email a couple times a month. Unsubscribe anytime.'}
       </p>

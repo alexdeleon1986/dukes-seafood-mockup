@@ -1,8 +1,22 @@
+// Sent with every response. No page can be shown inside another site's frame, so
+// nobody can lay a fake button over ours. This isn't a full content policy: one that
+// lists allowed scripts has to wait until the tag container is settled.
+const SECURITY_HEADERS = [
+  { key: 'Content-Security-Policy', value: "frame-ancestors 'none'; base-uri 'self'; object-src 'none'" },
+  { key: 'X-Frame-Options', value: 'DENY' },
+  { key: 'X-Content-Type-Options', value: 'nosniff' },
+  { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+  { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
+];
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   // 2.1 — Every indexed WordPress URL ends in '/'. Match that so cutover URLs
   // don't each eat a 308 redirect hop.
   trailingSlash: true,
+
+  // Don't announce the framework in every response.
+  poweredByHeader: false,
 
   // Any address other than dukesseafood.com stays out of search, including the
   // public vercel.app copy of the production build. It goes by the address, so
@@ -10,6 +24,7 @@ const nextConfig = {
   // follows the same rule.
   async headers() {
     return [
+      { source: '/:path*', headers: SECURITY_HEADERS },
       {
         source: '/:path*',
         missing: [{ type: 'host', value: '(www\\.)?dukesseafood\\.com' }],
