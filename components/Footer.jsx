@@ -42,7 +42,7 @@ export default async function Footer() {
               {menuHub.map((m) => (
                 <li key={m.slug}><Link href={`/menus/${m.slug}/`} prefetch={false}>{m.name}</Link></li>
               ))}
-              <li><a href={WP.nutrition}>Nutrition</a></li>
+              <li><Link href="/nutritional-information/" prefetch={false}>Nutrition</Link></li>
             </ul>
           </div>
 
@@ -55,7 +55,7 @@ export default async function Footer() {
               <li><Link href="/dukes-vip/" prefetch={false}>VIP Email Club</Link></li>
               <li><a href={WP.recipes}>Recipes</a></li>
               <li><a href={WP.blog}>Blog</a></li>
-              <li><a href={WP.careers}>Careers</a></li>
+              <li><Link href="/employment/" prefetch={false}>Careers</Link></li>
             </ul>
           </div>
         </div>

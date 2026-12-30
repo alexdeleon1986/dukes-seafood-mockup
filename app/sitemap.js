@@ -17,6 +17,8 @@ const STATIC_ROUTES = [
   '/dukes-vip/',
   '/dukes-vip-guest-check-in/',
   '/vip-club-sign-up/',
+  '/employment/',
+  '/nutritional-information/',
 ];
 
 export default async function sitemap() {
