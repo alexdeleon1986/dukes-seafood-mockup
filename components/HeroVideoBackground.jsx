@@ -47,7 +47,7 @@ export default function HeroVideoBackground() {
     <div className="hv-media">
       <Image
         className="hero-video-poster"
-        src="/images/tacoma-pilings.jpg"
+        src="/images/tacoma-dusk.jpg"
         alt=""
         fill
         sizes="100vw"

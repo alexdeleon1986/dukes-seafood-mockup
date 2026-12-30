@@ -107,6 +107,15 @@ export default async function LocationPage({ params }) {
             <p>{loc.lede}</p>
             {loc.about.paras.map((p) => <p key={p}>{p}</p>)}
           </div>
+          {loc.shots && (
+            <div className="loc-shots">
+              {loc.shots.map((s) => (
+                <div key={s.src} className="photo" style={{ '--ratio': s.ratio }}>
+                  <Image src={s.src} alt={s.alt} fill sizes="(max-width: 700px) 100vw, 50vw" />
+                </div>
+              ))}
+            </div>
+          )}
         </div>
       </section>
 

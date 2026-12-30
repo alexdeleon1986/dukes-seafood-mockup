@@ -31,7 +31,7 @@ export default function GroupDining() {
             </nav>
           </div>
           <div className="photo">
-            <Image src="/images/friends-cheers.jpg" alt="Two guests toasting with beers at a table full of food" fill sizes="40vw" />
+            <Image src="/images/filet.jpg" alt="Filet mignon with peppercorn sauce, potatoes and vegetables" fill sizes="40vw" />
           </div>
         </div>
       </section>

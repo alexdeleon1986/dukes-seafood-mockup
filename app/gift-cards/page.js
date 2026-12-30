@@ -22,7 +22,7 @@ export default function GiftCards() {
             </div>
           </div>
           <div className="photo">
-            <Image src="/images/dukes-sign-lamps.jpg" alt="Duke's Seafood cedar storefront sign" fill sizes="(max-width: 880px) 100vw, 50vw" preload fetchPriority="high" />
+            <Image src="/images/chowder-bowl-sign.jpg" alt="The Duke's Seafood sign at Green Lake, with a giant bowl of chowder mounted above it" fill sizes="(max-width: 880px) 100vw, 50vw" preload fetchPriority="high" />
           </div>
         </div>
       </section>

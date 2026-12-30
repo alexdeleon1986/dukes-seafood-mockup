@@ -10,9 +10,9 @@ export const metadata = {
 };
 
 const PEOPLE = [
-  { name: 'Duke Moscrip', role: 'Founder', photo: '/images/duke-portrait-2015.jpg', bio: 'Opened the original Duke\u2019s on Queen Anne in 1977. Sources the ingredients with John and Chef Bill, and has been out on the Alaska boats and docks himself.', pos: 'center top' },
-  { name: 'John Moscrip', role: 'CEO, partner, and Duke\u2019s son', photo: '/images/duke-john-bar.jpg', bio: 'Runs the day-to-day operations and the sourcing relationships. He and Duke help run the Duke\u2019s Damsel on a Train Foundation.', pos: '85% center' },
-  { name: 'Alan Caraco', role: 'Director of Culinary', photo: '/images/alan-caraco.jpg', bio: 'Runs the kitchens across all six restaurants. Develops the seasonal menu alongside Chef Bill\u2019s specials.', pos: 'center' },
+  { name: 'Duke Moscrip', role: 'Founder', photo: '/images/duke-moscrip-2026.jpg', bio: 'Opened the original Duke\u2019s on Queen Anne in 1977. Sources the ingredients with John and Chef Bill, and has been out on the Alaska boats and docks himself.', pos: '46% center' },
+  { name: 'John Moscrip', role: 'CEO, partner, and Duke\u2019s son', photo: '/images/john-moscrip-2026.jpg', bio: 'Runs the day-to-day operations and the sourcing relationships. He and Duke help run the Duke\u2019s Damsel on a Train Foundation.', pos: '54% center' },
+  { name: 'Alan Caraco', role: 'Director of Culinary', photo: '/images/alan-caraco-2026.jpg', bio: 'Runs the kitchens across all six restaurants. Develops the seasonal menu alongside Chef Bill\u2019s specials.', pos: '45% center' },
 ];
 
 // Dates and facts follow Duke's own timeline at dukesseafood.com/history/
@@ -43,7 +43,7 @@ export default function OurStory() {
             <p className="lede">Duke Moscrip opened the first restaurant in 1977. His son John runs the company now, and there are six Duke&apos;s around Puget Sound.</p>
           </div>
           <div className="photo">
-            <Image src="/images/duke-amy-jm-dock.jpg" alt="Duke, Amy, and John Moscrip on a dock" fill sizes="(max-width: 880px) 100vw, 50vw" preload fetchPriority="high" />
+            <Image src="/images/amy-duke-john-2026.jpg" alt="Amy, Duke and John Moscrip in a Duke&apos;s dining room, with Duke in the middle pointing a thumb at each of them" fill sizes="(max-width: 880px) 100vw, 50vw" preload fetchPriority="high" />
           </div>
         </div>
       </section>
@@ -87,6 +87,9 @@ export default function OurStory() {
             <h2 className="h-display">Duke goes up to Alaska to <em>meet the boats himself</em></h2>
             <p>He has spent decades making the trip to see how his salmon and halibut are caught and handled. On one of them, years back, his favorite captain held up a halibut that was too small, called it &ldquo;not Dukeworthy,&rdquo; and said to toss it back. The word stuck. Duke&apos;s still uses it for the fishermen and farmers it buys from.</p>
             <p>Alaska&apos;s constitution has required sustainable fisheries since statehood in 1959. That&apos;s the law our Alaska suppliers fish under.</p>
+            <div className="photo fillets">
+              <Image src="/images/salmon-sides.jpg" alt="Sides of salmon at the seafood counter" fill sizes="(max-width: 880px) 100vw, 40vw" />
+            </div>
           </div>
         </div>
       </section>
@@ -94,6 +97,12 @@ export default function OurStory() {
       <section className="sec">
         <div className="shell">
           <h2 className="h-display">Duke, John, and the man <em>running the kitchens</em></h2>
+          <figure className="team">
+            <div className="photo team-photo">
+              <Image src="/images/leadership-2026.jpg" alt="The Duke&apos;s leadership team smiling beside the bar, with Duke Moscrip in front" fill sizes="(max-width: 1240px) 100vw, 1240px" />
+            </div>
+            <figcaption>From left: Amy Moscrip, John Moscrip, Duke Moscrip, Alan Caraco, John Thelen (COO) and Patricio Lormendez (Regional Chef).</figcaption>
+          </figure>
           <ul className="people">
             {PEOPLE.map((p) => (
               <li key={p.name}>
@@ -138,7 +147,7 @@ export default function OurStory() {
             <a href={FOUNDATION_URL} className="btn btn-cream btn-lg">Visit the foundation <Arrow /></a>
           </div>
           <div className="photo">
-            <Image src="/images/foundation-logo.jpg" alt="Duke's Damsel on a Train Foundation logo" fill sizes="(max-width: 960px) 100vw, 40vw" />
+            <Image src="/images/up-river-wines.jpg" alt="A salmon burger in front of bottles of Up River Red and Up River White" fill sizes="(max-width: 960px) 100vw, 40vw" />
           </div>
         </div>
       </section>

@@ -12,11 +12,11 @@ import { Arrow } from '@/components/icons';
 // none on purpose: the only candidates sit next to bread.
 const MENU_IMAGES = {
   'lunch-dinner-menu': { src: '/images/menu-fish-and-chips.jpg', alt: "Duke's fish and chips with fries, slaw and dipping sauces" },
-  'happy-hour-menu': { src: '/images/menu-chowder-breadbowl.jpg', alt: 'Award-winning clam chowder in a sourdough bread bowl with a margarita' },
-  'drinks-menu': { src: '/images/menu-bloody-mary.jpg', alt: "Duke's Bloody Mary with a grilled prawn and asparagus garnish" },
+  'happy-hour-menu': { src: '/images/salmon-bites.jpg', alt: 'A bowl of fried salmon bites with two dipping sauces and a pink cocktail' },
+  'drinks-menu': { src: '/images/bartender.jpg', alt: 'A bartender stirring a cocktail at the Bellevue bar', pos: '50% 20%' },
   'dessert-menu': { src: '/images/menu-dessert-pie.jpg', alt: 'A slice of layered chocolate and espresso ice cream pie with whipped cream' },
   'kids-menu': { src: '/images/menu-kids-plate.jpg', alt: 'Kids fish and chips plate with fries, slaw and dipping sauces' },
-  'specials': { src: '/images/menu-spread.jpg', alt: 'Stuffed lobster tail with lemon and melted butter on a Duke\u2019s checked plate' },
+  'specials': { src: '/images/prawn-tagliatelle.jpg', alt: 'Tagliatelle with prawns, peas and shaved cheese in a blue-patterned bowl' },
 };
 
 export async function generateStaticParams() {
@@ -126,7 +126,7 @@ export default async function MenuPage({ params }) {
           {/* Hidden on small screens, and lazy so phones never download it. */}
           {img && (
             <div className="photo">
-              <Image src={img.src} alt={img.alt} fill sizes="45vw" />
+              <Image src={img.src} alt={img.alt} fill sizes="45vw" style={img.pos ? { objectPosition: img.pos } : undefined} />
             </div>
           )}
         </div>

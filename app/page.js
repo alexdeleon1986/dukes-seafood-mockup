@@ -73,7 +73,7 @@ export default function Home() {
         <div className="shell">
           <div className="feature-row flip">
             <div className="photo">
-              <Image src="/images/patio-spread.jpg" alt="Fish and chips, a sandwich, fries and a cocktail on a sunny Duke's patio table" fill sizes="(max-width: 880px) 100vw, 50vw" />
+              <Image src="/images/happy-hour-table.jpg" alt="Two raised cocktails over a patio table of appetizers and bread" fill sizes="(max-width: 880px) 100vw, 50vw" />
             </div>
             <div>
               <h2 className="h-display">Happy hour comes around <em>twice a day</em>, and the plates never shrink</h2>
