@@ -54,7 +54,7 @@ export default function OurStory() {
             <h2 className="h-display">Duke wanted somewhere <em>less formal</em>, so in 1977 he went and opened it</h2>
             <p>Duke was a stockbroker who liked taking clients to lunch so much that he fell in love with restaurants. On opening night at his first one, his family and friends weren&apos;t getting good service, so he got up from the table, put on an apron, and went to work.</p>
             <p>That was Ray&apos;s Boathouse. In 1977 he broke away from the partnership there and opened a place of his own, Duke&apos;s Bar &amp; Grill, on Queen Anne, two blocks from the Seattle Center. It was about as informal as a restaurant gets: the crew was paid in cash every night, and the money lived in cigar boxes because there wasn&apos;t a register.</p>
-            <p>He&apos;d wanted a hangout with good food and no fuss. The ad agencies on lower Queen Anne found it, the place was packed, and he had one.</p>
+            <p>He&apos;d wanted a hangout with good food and no fuss. Once the ad agencies on lower Queen Anne found the place, it was packed, and he had his hangout.</p>
           </div>
           <div className="story-photos">
             <figure>

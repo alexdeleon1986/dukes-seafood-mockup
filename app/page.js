@@ -45,7 +45,7 @@ export default function Home() {
         <div className="shell">
           <div>
             <h2 className="h-display">Reserve a table at <em>any of the six</em></h2>
-            <p className="lede">Pick a restaurant, a date, and a time, and we&apos;ll hand you off to OpenTable to confirm. (You can also just walk in.)</p>
+            <p className="lede">Pick a restaurant, a date, and a time, and we&apos;ll hand you off to OpenTable to confirm.</p>
           </div>
           <ReservationWidget />
         </div>
