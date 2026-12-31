@@ -10,9 +10,9 @@ export const metadata = {
 };
 
 const PEOPLE = [
-  { name: 'Duke Moscrip', role: 'Founder', photo: '/images/duke-moscrip-2026.jpg', bio: 'Duke set out to be a doctor, became a stockbroker, and opened the original Duke\u2019s on Queen Anne in 1977. He sources the ingredients with John and Chef Bill, and he\u2019s been out on the Alaska boats and docks himself.', pos: '46% center' },
+  { name: 'Duke Moscrip', role: 'Founder', photo: '/images/duke-moscrip-2026.jpg', bio: 'Duke set out to be a doctor, became a stockbroker, and opened the original Duke\u2019s on Queen Anne in 1977. He sources the ingredients with John, and he\u2019s been out on the Alaska boats and docks himself.', pos: '46% center' },
   { name: 'John Moscrip', role: 'CEO, partner, and Duke\u2019s son', photo: '/images/john-moscrip-2026.jpg', bio: 'John runs the company day to day and looks after our relationships with the people we buy from. He and Duke also help run the Duke\u2019s Damsel on a Train Foundation. (As a teenager, he once tied Tiger Woods in a golf tournament.)', pos: '54% center' },
-  { name: 'Alan Caraco', role: 'Director of Culinary', photo: '/images/alan-caraco-2026.jpg', bio: 'Alan runs the kitchens at all six restaurants, and he develops the seasonal menu alongside Chef Bill\u2019s specials.', pos: '45% center' },
+  { name: 'Alan Caraco', role: 'Director of Culinary', photo: '/images/alan-caraco-2026.jpg', bio: 'Alan runs the kitchens at all six restaurants, and he develops the seasonal menu.', pos: '45% center' },
 ];
 
 // Dates and facts follow Duke's own timeline at dukesseafood.com/history/

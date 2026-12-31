@@ -11,7 +11,8 @@ export const metadata = {
 
 // The recipe story follows Duke's own telling at dukesseafood.com
 // (award-winning-clam-chowder-story and history pages, read December 24, 2026).
-// It used to say the recipe never changed; Chef Bill says it has.
+// It used to say the recipe never changed; the kitchen has changed it over the years.
+// Chef Bill Ranniger has died. Write about him in the past tense.
 export default async function Chowder() {
   const menu = await getMenu('lunch-dinner-menu');
   const chowders = menu.groups.find((g) => /chowder/i.test(g.title))?.items.filter((it) => it.gf && !/sampler/i.test(it.name)) || [];
@@ -43,7 +44,7 @@ export default async function Chowder() {
               <h2 className="h-display">From New England, by way of <em>South Lake Union</em></h2>
               <p>Duke&apos;s grandfather, John Fitzgerald Cox, claimed he made the best clam chowder in New England. Duke remembered the recipe when he opened his own place, though getting it right took a while, and the chef threatened to quit more than once.</p>
               <p>By 1978, guests at the first Bellevue Duke&apos;s were asking for it, and in 1989 it got a restaurant of its own, the first Chowder House, on South Lake Union. It also won both the judges&apos; vote and the people&apos;s choice at the Seattle Chowder Cook-Off three years straight. In year four, with other restaurants threatening to stay home, the organizers asked Duke to quit entering and be a judge instead. They gave him a Golden Ladle for his trouble.</p>
-              <p>Chef Bill has kept tinkering with it since (the latest version is all natural), so we wouldn&apos;t call the recipe finished.</p>
+              <p>Chef &ldquo;Wild&rdquo; Bill Ranniger kept working on the recipe over the years, and the chowder we serve today is all natural.</p>
             </div>
           </div>
         </div>
