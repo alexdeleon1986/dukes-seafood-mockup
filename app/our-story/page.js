@@ -98,7 +98,7 @@ export default function OurStory() {
 
       <section className="sec">
         <div className="shell">
-          <h2 className="h-display">Duke, John, and the man <em>running the kitchens</em></h2>
+          <h2 className="h-display">Three Moscrips, two chefs, and a COO <em>walk into a bar</em></h2>
           <figure className="team">
             <div className="photo team-photo">
               <Image src="/images/leadership-2026.jpg" alt="The Duke&apos;s leadership team smiling beside the bar, with Duke Moscrip in front" fill sizes="(max-width: 1240px) 100vw, 1240px" />
