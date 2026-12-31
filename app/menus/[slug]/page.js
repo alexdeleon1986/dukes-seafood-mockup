@@ -118,6 +118,7 @@ export default async function MenuPage({ params }) {
           <div>
             <h1 className="h-display">{menu.name} <em>menu</em></h1>
             <p className="lede">{menu.note}</p>
+            {slug === 'drinks-menu' && <p className="menu-deal"><strong>Every Monday,</strong> bottles of wine are half price.</p>}
             <div className="hero-ctas">
               <ReserveModal triggerClassName="btn btn-primary" triggerLabel="Reserve a table" />
               <Link href="/menus/" prefetch={false} className="btn btn-ghost">All menus</Link>

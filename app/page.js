@@ -78,6 +78,7 @@ export default function Home() {
             <div>
               <h2 className="h-display">Happy hour comes around <em>twice a day</em>, and the plates never shrink</h2>
               <p>Happy hour runs {HAPPY_HOUR}, seven days a week, in the bar and out on the deck. The dishes come straight off the regular menu at happy hour prices, in full portions.</p>
+              <p>Mondays are for wine. Every bottle on the list is half price.</p>
               <div className="actions">
                 <Link href="/menus/happy-hour-menu/" prefetch={false} className="btn btn-primary">See the happy hour menu <Arrow /></Link>
                 <Link href="/locations/" prefetch={false} className="btn btn-ghost">Find a table</Link>

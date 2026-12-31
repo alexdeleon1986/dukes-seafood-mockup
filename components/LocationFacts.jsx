@@ -2,7 +2,8 @@ import TodayHours from '@/components/TodayHours';
 import { directionsUrl } from '@/lib/locations';
 
 // Address, today's hours, phone and parking: the four things a guest opens a
-// restaurant's page to find.
+// restaurant's page to find. Then the Monday wine deal, which Duke's own
+// restaurant pages put near the top.
 export default function LocationFacts({ loc }) {
   return (
     <dl className="loc-facts">
@@ -24,6 +25,10 @@ export default function LocationFacts({ loc }) {
       <div>
         <dt>Parking</dt>
         <dd>{loc.parking}</dd>
+      </div>
+      <div>
+        <dt>Mondays</dt>
+        <dd>Half-price bottles of wine</dd>
       </div>
     </dl>
   );
