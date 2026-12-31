@@ -142,7 +142,7 @@ export default async function LocationPage({ params }) {
         <div className="shell">
           <div>
             <h2 className="h-display">Reserve at <em>{loc.name}</em></h2>
-            <p className="lede">Walk-ins are always welcome at the bar, with the full menu and happy hour served there every day of the week.</p>
+            <p className="lede">No reservation? Come on in. We seat walk-ins in the bar and the dining room, though a reservation is the safer bet on Friday and Saturday nights. The bar serves the full menu and happy hour every day of the week.</p>
           </div>
           <ReservationWidget slug={loc.slug} />
         </div>
@@ -180,7 +180,7 @@ export default async function LocationPage({ params }) {
               <div><dt>Dinner, {sameClose ? 'daily' : 'Sunday to Thursday'}</dt><dd>3 to {clock(CLOSES)}</dd></div>
               {!sameClose && <div><dt>Dinner, Friday and Saturday</dt><dd>3 to {clock(loc.weekendClose)}</dd></div>}
             </dl>
-            <p className="location-perk"><strong>Wine Down Monday:</strong> 50% off every bottle of wine, all day.</p>
+            <p className="location-perk"><strong>Wine Down Monday:</strong> every bottle of wine is half price.</p>
           </div>
         </div>
       </section>

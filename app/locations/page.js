@@ -16,7 +16,7 @@ export default function LocationsIndex() {
       <section className="page-head">
         <div className="shell">
           <h1 className="h-display">Six dining rooms, <em>one family</em></h1>
-          <p className="lede">From the Tacoma waterfront to downtown Bellevue, the Moscrip family still owns and runs every one. Happy hour is {HAPPY_HOUR}, daily, at all six.</p>
+          <p className="lede">The Moscrip family still owns and runs every one, and the menu&apos;s the same at all six, so pick by the view or by whichever you can get to first. Happy hour is {HAPPY_HOUR}, every day, at all of them.</p>
           <ReserveModal triggerClassName="btn btn-primary btn-lg" triggerLabel="Reserve a table" />
         </div>
       </section>

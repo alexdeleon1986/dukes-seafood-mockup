@@ -202,7 +202,7 @@ export default function ReservationWidget({ slug, defaultSlug = '' }) {
           </>
         ) : (
           <>
-            {!slug && <p className="rf-hint">Walk-ins welcome at the bar.</p>}
+            {!slug && <p className="rf-hint">Walk-ins are welcome in the bar and the dining room.</p>}
             <button type="submit" className="btn btn-primary btn-lg">
               {loc ? `Book at ${loc.name}` : 'Book a table'} <Arrow />
             </button>

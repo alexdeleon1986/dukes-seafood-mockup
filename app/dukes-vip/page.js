@@ -24,7 +24,7 @@ export default function DukesVip() {
         <div className="shell">
           <div className="vip-card">
             <h2 className="h-display">Join the club</h2>
-            <p className="body">Sign up once and a 2-for-1 dinner offer lands in your inbox automatically. It takes about a minute.</p>
+            <p className="body">It takes about a minute to sign up, and then a 2-for-1 dinner offer lands in your inbox automatically.</p>
             <Link href="/vip-club-sign-up/" prefetch={false} className="btn btn-primary btn-lg">Join the email club <Arrow /></Link>
           </div>
           <div className="vip-card">
@@ -50,7 +50,7 @@ export default function DukesVip() {
             <h3>Up to $20 off, every time you dine</h3>
             <p className="body">Check in after any visit and we take $10 off a bill of $50 or more, or $20 off a bill of $100 or more. At any of our six restaurants.</p>
           </div>
-          <p className="body">You&apos;ll also get our newsletter: stories from {YEARS} of Duke&apos;s, recipes and tips from Wild Bill Ranniger, and member-only promotions.</p>
+          <p className="body">You&apos;ll also get our newsletter a couple of times a month, with stories from {YEARS} of Duke&apos;s, recipes and tips from Wild Bill Ranniger, and member-only promotions.</p>
         </div>
       </section>
     </div>

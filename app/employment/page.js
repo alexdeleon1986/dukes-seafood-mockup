@@ -23,7 +23,7 @@ export default function Careers() {
         <div className="shell">
           <div>
             <h1 className="h-display">Come work <em>at Duke&apos;s</em></h1>
-            <p className="lede">Each restaurant does its own hiring. Bring your resume to the one where you&apos;d like to work, Monday through Thursday, between 2 and 5pm. No phone calls, please.</p>
+            <p className="lede">Each restaurant does its own hiring, so bring your resume to the one where you&apos;d like to work. Come by Monday through Thursday, between 2 and 5pm. No phone calls, please.</p>
             <div className="hero-ctas">
               <a href="#restaurants" className="btn btn-primary btn-lg">Choose a restaurant <Arrow /></a>
             </div>
@@ -38,7 +38,7 @@ export default function Careers() {
         <div className="shell">
           <div className="sec-head">
             <h2 className="h-display">Where to bring <em>your resume</em></h2>
-            <p className="head-aside">Duke&apos;s is looking for managers too. Apply the same way, at the restaurant you&apos;re interested in.</p>
+            <p className="head-aside">We&apos;re looking for managers, too. You&apos;d apply the same way, at the restaurant you have your eye on.</p>
           </div>
           <ul className="apply-list">
             {LOCATION_LIST.map((l) => (

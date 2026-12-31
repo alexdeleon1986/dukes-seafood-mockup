@@ -51,7 +51,7 @@ export default function FrozenChowders() {
         <div className="shell">
           <div>
             <h1 className="h-display">Duke&apos;s chowder, <em>at home</em></h1>
-            <p className="lede">All the flavors of our signature chowders, ready any night of the week. Every one is gluten free and simple to make. Keep it frozen, then boil the pouch. Serves one to two.</p>
+            <p className="lede">Keep a box in the freezer and you&apos;re only a pot of boiling water away from Duke&apos;s chowder, any night of the week. Leave it frozen until you&apos;re ready, then boil the pouch. Each one serves one to two, and all three are gluten free.</p>
             <div className="hero-ctas">
               <a href={SOUND_BITES} className="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">Order from Sound Bites <Arrow /></a>
               <Link href="/chowder/" prefetch={false} className="btn btn-ghost btn-lg">About the chowder</Link>
@@ -92,11 +92,11 @@ export default function FrozenChowders() {
       <section className="sec">
         <div className="shell-narrow">
           <h2 className="h-display">Find it <em>near you</em></h2>
-          <p className="body">Duke&apos;s frozen chowders and bisque are stocked at grocers around the Puget Sound:</p>
+          <p className="body">These grocers around Puget Sound keep our chowders and bisque in the freezer aisle:</p>
           <ul className="plain-list">
             {RETAILERS.map((r) => <li key={r}>{r}</li>)}
           </ul>
-          <p className="body">Want it delivered? <a href={SOUND_BITES} target="_blank" rel="noopener noreferrer">Sound Bites</a> brings them straight to your door.</p>
+          <p className="body">Not up for a trip to the store? <a href={SOUND_BITES} target="_blank" rel="noopener noreferrer">Sound Bites</a> will bring them to your door.</p>
         </div>
       </section>
     </div>

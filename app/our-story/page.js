@@ -10,26 +10,26 @@ export const metadata = {
 };
 
 const PEOPLE = [
-  { name: 'Duke Moscrip', role: 'Founder', photo: '/images/duke-moscrip-2026.jpg', bio: 'Opened the original Duke\u2019s on Queen Anne in 1977. Sources the ingredients with John and Chef Bill, and has been out on the Alaska boats and docks himself.', pos: '46% center' },
-  { name: 'John Moscrip', role: 'CEO, partner, and Duke\u2019s son', photo: '/images/john-moscrip-2026.jpg', bio: 'Runs the day-to-day operations and the sourcing relationships. He and Duke help run the Duke\u2019s Damsel on a Train Foundation.', pos: '54% center' },
-  { name: 'Alan Caraco', role: 'Director of Culinary', photo: '/images/alan-caraco-2026.jpg', bio: 'Runs the kitchens across all six restaurants. Develops the seasonal menu alongside Chef Bill\u2019s specials.', pos: '45% center' },
+  { name: 'Duke Moscrip', role: 'Founder', photo: '/images/duke-moscrip-2026.jpg', bio: 'Duke set out to be a doctor, became a stockbroker, and opened the original Duke\u2019s on Queen Anne in 1977. He sources the ingredients with John and Chef Bill, and he\u2019s been out on the Alaska boats and docks himself.', pos: '46% center' },
+  { name: 'John Moscrip', role: 'CEO, partner, and Duke\u2019s son', photo: '/images/john-moscrip-2026.jpg', bio: 'John runs the company day to day and looks after our relationships with the people we buy from. He and Duke also help run the Duke\u2019s Damsel on a Train Foundation. (As a teenager, he once tied Tiger Woods in a golf tournament.)', pos: '54% center' },
+  { name: 'Alan Caraco', role: 'Director of Culinary', photo: '/images/alan-caraco-2026.jpg', bio: 'Alan runs the kitchens at all six restaurants, and he develops the seasonal menu alongside Chef Bill\u2019s specials.', pos: '45% center' },
 ];
 
 // Dates and facts follow Duke's own timeline at dukesseafood.com/history/
 // (read December 24, 2026); the foundation's from dukesdamselonatrain.com.
 const TIMELINE = [
-  ['1977', 'Duke\u2019s Bar & Grill opens on Queen Anne.', 'Two blocks from the Seattle Center. Chalkboard menu, eclectic food, cigar boxes for a register.'],
-  ['1978', 'The original Duke\u2019s Bellevue follows.', 'Guests across the lake are already asking for the clam chowder. It runs until the lease is lost in 1994.'],
-  ['1987', 'Duke wants to buy the Mariners.', 'He floats the idea and the fans rally behind it. He stays in the restaurant business.'],
+  ['1977', 'Duke\u2019s Bar & Grill opens on Queen Anne.', 'Two blocks from the Seattle Center, with a chalkboard menu, eclectic food, and cigar boxes for a register.'],
+  ['1978', 'The original Duke\u2019s Bellevue follows.', 'Guests across the lake are already asking for the clam chowder. It runs until we lose the lease in 1994.'],
+  ['1987', 'Duke wants to buy the Mariners.', 'He floats the idea, and the fans rally behind it. (He stays in the restaurant business.)'],
   ['1989', 'The first Chowder House opens on South Lake Union.', 'Views up the lake, a dock for guests who come by boat, and chowder at the center of the menu.'],
   ['1990', 'Duke\u2019s Green Lake opens.', 'Across from the lake, with an umbrella-covered patio facing the walkers and the bikers.'],
-  ['1990', 'Duke tries fancy.', 'Duke\u2019s Yacht Club has white tablecloths and a spot just down the lake from the Chowder House. Guests let him know they\u2019d rather have the Chowder House.'],
-  ['2005', 'Kent Station opens.', 'Inside the Kent Station center, with a patio and free parking.'],
-  ['2006', 'Tacoma Waterfront opens on Ruston Way.', 'Built on pilings over Puget Sound. The water at your shoulder, Mount Rainier in the window.'],
-  ['2008', 'Southcenter opens at Westfield Mall.', 'Full menu, full bar, a big patio, easy to reach from anywhere south of Seattle.'],
-  ['2017', 'Duke\u2019s returns to Bellevue.', 'A showpiece room in Lincoln Square South, twenty-three years after the first one closed.'],
-  ['2019', 'South Lake Union moves up the lake.', 'Into the old Yacht Club building, on the second floor, with Dockside at Duke\u2019s below it as the first event venue.'],
-  ['2022', 'The Duke\u2019s Damsel on a Train Foundation starts.', 'With Damsel Cellars and Pat Monahan of the band Train, to raise money for wild salmon in the Pacific Northwest.'],
+  ['1990', 'Duke tries fancy.', 'Duke\u2019s Yacht Club has white tablecloths and a spot just down the lake from the Chowder House. Guests make it clear which of the two they like better.'],
+  ['2005', 'Kent Station opens.', 'It\u2019s near the Green River campus and the ShoWare Center, with a patio and free parking.'],
+  ['2006', 'Tacoma Waterfront opens on Ruston Way.', 'It\u2019s built on pilings over Puget Sound. Duke runs a letter to guests in the Tacoma newspaper, and so many people come to dinner that we can\u2019t keep up.'],
+  ['2008', 'Southcenter opens at Westfield Mall.', 'Weary shoppers get a full bar, a big patio, and somewhere to put the bags down.'],
+  ['2017', 'Duke\u2019s returns to Bellevue.', 'We open a showpiece room in Lincoln Square South, twenty-three years after the first one closed.'],
+  ['2019', 'South Lake Union moves up the lake.', 'We go back to the old Yacht Club building and take the second floor, with Dockside at Duke\u2019s below us as our first event venue.'],
+  ['2022', 'The Duke\u2019s Damsel on a Train Foundation starts.', 'We start it with Damsel Cellars and Pat Monahan of the band Train, to raise money for wild salmon in the Pacific Northwest.'],
   ['2023', 'Up River Red goes on the wine list.', 'A Candy Mountain red whose proceeds go to wild salmon. Up River White joins it a year later.'],
 ];
 
@@ -40,7 +40,7 @@ export default function OurStory() {
         <div className="shell">
           <div>
             <h1 className="h-display">The register was a cigar box, and <em>the family still runs the place</em></h1>
-            <p className="lede">Duke Moscrip opened the first restaurant in 1977. His son John runs the company now, and there are six Duke&apos;s around Puget Sound.</p>
+            <p className="lede">Duke Moscrip opened the first Duke&apos;s in 1977. His son John runs the company now, there are six of us around Puget Sound, and we did eventually get a cash register.</p>
           </div>
           <div className="photo">
             <Image src="/images/amy-duke-john-2026.jpg" alt="Amy, Duke and John Moscrip in a Duke&apos;s dining room, with Duke in the middle pointing a thumb at each of them" fill sizes="(max-width: 880px) 100vw, 50vw" preload fetchPriority="high" />
@@ -52,8 +52,9 @@ export default function OurStory() {
         <div className="shell">
           <div>
             <h2 className="h-display">Duke wanted somewhere <em>less formal</em>, so in 1977 he went and opened it</h2>
-            <p>Duke Moscrip broke away from a partnership at Ray&apos;s Boathouse and opened the first Duke&apos;s Bar &amp; Grill on Queen Anne, two blocks from the Seattle Center. Cigar boxes stood in for a register because nobody had time to set up a real one yet.</p>
-            <p>He wanted a hangout. Quality, but no fuss. That tension between casual and serious has run through every Duke&apos;s since.</p>
+            <p>Duke was a stockbroker who liked taking clients to lunch so much that he fell in love with restaurants. On opening night at his first one, his family and friends weren&apos;t getting good service, so he got up from the table, put on an apron, and went to work.</p>
+            <p>That was Ray&apos;s Boathouse. In 1977 he broke away from the partnership there and opened a place of his own, Duke&apos;s Bar &amp; Grill, on Queen Anne, two blocks from the Seattle Center. It was about as informal as a restaurant gets: the crew was paid in cash every night, and the money lived in cigar boxes because there wasn&apos;t a register.</p>
+            <p>He&apos;d wanted a hangout with good food and no fuss. The ad agencies on lower Queen Anne found it, the place was packed, and he had one.</p>
           </div>
           <div className="story-photos">
             <figure>
@@ -85,8 +86,9 @@ export default function OurStory() {
           </div>
           <div>
             <h2 className="h-display">Duke goes up to Alaska to <em>meet the boats himself</em></h2>
-            <p>He has spent decades making the trip to see how his salmon and halibut are caught and handled. On one of them, years back, his favorite captain held up a halibut that was too small, called it &ldquo;not Dukeworthy,&rdquo; and said to toss it back. The word stuck. Duke&apos;s still uses it for the fishermen and farmers it buys from.</p>
-            <p>Alaska&apos;s constitution has required sustainable fisheries since statehood in 1959. That&apos;s the law our Alaska suppliers fish under.</p>
+            <p>In the mid-1980s Duke was invited to Alaska to see how fish were handled. He watched a catch being unloaded at a processing plant and realized he didn&apos;t know how any of it had been caught, so he started going out on the boats to find out. He&apos;s been making the trip for decades.</p>
+            <p>On one of those trips, his favorite captain held up a halibut that was too small, called it &ldquo;not Dukeworthy,&rdquo; and said to toss it back. The word stuck, and we still use it for the fishermen and farmers we buy from.</p>
+            <p>Alaska&apos;s constitution has required sustainable fisheries since statehood in 1959, and that&apos;s the law our Alaska suppliers fish under.</p>
             <div className="photo fillets">
               <Image src="/images/salmon-sides.jpg" alt="Sides of salmon at the seafood counter" fill sizes="(max-width: 880px) 100vw, 40vw" />
             </div>
@@ -143,7 +145,7 @@ export default function OurStory() {
         <div className="shell">
           <div>
             <h2 className="h-display">We&apos;ve served wild salmon for {YEARS}, and we&apos;d like to <em>serve it for fifty more</em></h2>
-            <p className="lede">In 2022 we started the Duke&apos;s Damsel on a Train Foundation with Damsel Cellars and Pat Monahan of the band Train. It raises money for nonprofits that protect wild salmon, partly through two wines we pour, Up River Red and Up River White.</p>
+            <p className="lede">That only works if there are still wild salmon to serve. So in 2022 we started the Duke&apos;s Damsel on a Train Foundation with Damsel Cellars and Pat Monahan of the band Train, to raise money for the nonprofits that protect them. Two of the wines we pour, Up River Red and Up River White, help pay for it.</p>
             <a href={FOUNDATION_URL} className="btn btn-cream btn-lg">Visit the foundation <Arrow /></a>
           </div>
           <div className="photo">

@@ -23,7 +23,7 @@ export default function GroupDining() {
         <div className="shell">
           <div>
             <h1 className="h-display">Your party, <em>Duke&apos;s style</em></h1>
-            <p className="lede">Every Duke&apos;s takes groups, and Bellevue, South Lake Union, and Southcenter have private or semi-private rooms. Pick a restaurant to see its rooms and who to call.</p>
+            <p className="lede">Every Duke&apos;s takes groups, and our biggest room holds fifty. Bellevue, South Lake Union, and Southcenter have private or semi-private rooms, too. Pick a restaurant to see its spaces and who to call.</p>
             <nav aria-label="Restaurants on this page">
               <ul className="groups-jump">
                 {LOCATION_LIST.map((l) => <li key={l.slug}><a href={`#${l.slug}`}>{l.name}</a></li>)}
